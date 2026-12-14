@@ -13,4 +13,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<img alt="Gojo Satoru running (Jujutsu Kaisen)" src="https://github.com/yutosuda/yutosuda/blob/main/gojo.gif?raw=true" width="100%">
+<img alt="Close-up of an orange and white cat staring at the camera" src="https://github.com/yutosuda/yutosuda/blob/main/staring-cat.gif?raw=true" width="100%">
