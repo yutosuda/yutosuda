@@ -3,8 +3,8 @@
   "timeZone": "Asia/Tokyo",
   "showCost": true,
   "calendar": {
-    "minWeeks": 26,
-    "maxWeeks": 52
+    "minWeeks": 53,
+    "maxWeeks": 53
   },
   "sources": {
     "claudeCode": true,

@@ -129,10 +129,10 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
   const weeks = stats.weeksCount;
 
   const availGridW = innerW;
-  const gap = weeks <= 30 ? 4 : weeks <= 40 ? 3 : 2.5;
+  const gap = weeks <= 30 ? 4 : 3;
   const rawCell = (availGridW - gap * (weeks - 1)) / weeks;
   const cell = Math.min(24, Math.floor(rawCell * 10) / 10);
-  const cellRx = cell >= 18 ? 4 : cell >= 12 ? 3 : 2;
+  const cellRx = cell >= 18 ? 4 : cell >= 13 ? 3 : 2;
   const gridW = weeks * cell + (weeks - 1) * gap;
   const gridH = 7 * cell + 6 * gap;
 
@@ -220,14 +220,25 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
     const idx = w * 7;
     if (idx >= stats.days.length) break;
     let labelDay = stats.days[idx].day;
+    let hasMonthStart = false;
     for (let d = 0; d < 7 && idx + d < stats.days.length; d++) {
       if (stats.days[idx + d].day.endsWith("-01")) {
         labelDay = stats.days[idx + d].day;
+        hasMonthStart = true;
         break;
       }
     }
     const mKey = labelDay.slice(0, 7);
     if (mKey !== lastMonth) {
+      // Skip week 0 label if a new month starts in week 1 or 2 (avoids colliding with the full month label)
+      if (w === 0 && !hasMonthStart) {
+        const nextTwoWeeksHaveStart =
+          stats.days.slice(7, 21).some((d) => d.day.endsWith("-01"));
+        if (nextTwoWeeksHaveStart) {
+          lastMonth = mKey;
+          continue;
+        }
+      }
       const x = gridStartX + w * (cell + gap);
       if (x - lastMonthX >= 28) {
         parts.push(
