@@ -68,20 +68,13 @@ function fnv1aHash(input: string): number {
   return hash >>> 0;
 }
 
-function titleCaseToken(s: string): string {
-  if (!s) return "";
-  if (/^[a-z]\d/i.test(s) && s.length <= 4) return s.toUpperCase();
-  if (/^(gpt|glm|oss|ai|llm|r1|v\d)/i.test(s)) return s.toUpperCase();
-  return s[0].toUpperCase() + s.slice(1).toLowerCase();
-}
-
 function stripModelNoise(raw: string): string {
   let s = raw.trim();
   // Strip provider prefix (e.g. anthropic/, openai/, google/, openrouter/anthropic/)
   while (s.includes("/")) {
     s = s.slice(s.indexOf("/") + 1);
   }
-  // Strip effort labels in parentheses, tags, and date snapshots
+  // Strip effort labels in parentheses, tags, and date snapshots while keeping exact versioned model IDs
   s = s
     .replace(/\s*\((low|medium|high|xhigh|minimal)\)\s*$/i, "")
     .replace(/@\d{6,8}$/, "")
@@ -95,64 +88,16 @@ function stripModelNoise(raw: string): string {
 
 function inferAutoGroup(rawModel: string): { id: string; label: string } {
   const cleaned = stripModelNoise(rawModel);
-  const lower = cleaned.toLowerCase();
-
-  if (!lower || lower === "unknown" || lower === "<synthetic>") {
-    return { id: "other", label: "Other" };
-  }
-
-  // Claude Opus version-specific auto-grouping (e.g. claude-opus-5-7 -> Claude Opus 5.7)
-  const opusMatch = lower.match(/^claude-opus-(\d+)(?:[.-](\d+))?/);
-  if (opusMatch) {
-    const ver = opusMatch[2] ? `${opusMatch[1]}.${opusMatch[2]}` : opusMatch[1];
-    const idVer = opusMatch[2] ? `${opusMatch[1]}-${opusMatch[2]}` : opusMatch[1];
-    return { id: `claude-opus-${idVer}`, label: `Claude Opus ${ver}` };
-  }
-
-  // Other future Claude families (e.g. claude-nova-1 -> Claude Nova)
-  const claudeMatch = lower.match(/^claude-([a-z]+)/);
-  if (claudeMatch) {
-    const fam = claudeMatch[1];
-    return { id: `claude-${fam}`, label: `Claude ${titleCaseToken(fam)}` };
-  }
-
-  // Future Gemini models (e.g. gemini-4-helium -> Gemini Helium, gemini-5-pro -> Gemini 5 Pro)
-  const geminiTierMatch = lower.match(/^gemini-(\d+(?:\.\d+)?)-(pro|flash|ultra|lite|nano)/);
-  if (geminiTierMatch) {
-    return {
-      id: `gemini-${geminiTierMatch[1].replace(/\./g, "-")}-${geminiTierMatch[2]}`,
-      label: `Gemini ${geminiTierMatch[1]} ${titleCaseToken(geminiTierMatch[2])}`,
-    };
-  }
-  const geminiNamedMatch = lower.match(/^gemini-(?:\d+(?:\.\d+)?-)?([a-z]+)/);
-  if (geminiNamedMatch) {
-    const name = geminiNamedMatch[1];
-    return { id: `gemini-${name}`, label: `Gemini ${titleCaseToken(name)}` };
-  }
-
-  // Common third-party families
-  if (/^grok\b|^grok-/.test(lower)) return { id: "grok", label: "Grok" };
-  if (/^qwen/.test(lower)) return { id: "qwen", label: "Qwen" };
-  if (/^llama/.test(lower)) return { id: "llama", label: "Llama" };
-  if (/^(mistral|codestral|devstral|pixtral)/.test(lower)) {
-    return { id: "mistral", label: "Mistral" };
-  }
-  if (/^kimi/.test(lower)) return { id: "kimi", label: "Kimi" };
-  if (/^glm/.test(lower)) return { id: "glm", label: "GLM" };
-  if (/^minimax/.test(lower)) return { id: "minimax", label: "MiniMax" };
-  if (/^composer/.test(lower)) return { id: "composer", label: "Composer" };
-
-  // Generic clean normalization for any other model
-  const tokens = cleaned
-    .split(/[-_\s]+/)
-    .filter(Boolean)
-    .slice(0, 3);
-  const id = tokens
-    .join("-")
+  const normalized = cleaned
     .toLowerCase()
-    .replace(/[^a-z0-9-]/g, "");
-  const label = tokens.map(titleCaseToken).join(" ");
-  return id ? { id: `auto-${id}`, label } : { id: "other", label: "Other" };
+    .replace(/\s+/g, "-")
+    .replace(/[^a-z0-9._-]/g, "");
+
+  if (!normalized || normalized === "unknown" || normalized === "synthetic") {
+    return { id: "other", label: "other" };
+  }
+
+  return { id: normalized, label: normalized };
 }
 
 class ModelClassifier {
@@ -273,10 +218,11 @@ function estimateCostUsd(
   if (!rates) return 0;
   let r = rates[groupId];
   if (!r) {
-    if (groupId.startsWith("claude-opus-")) r = rates["claude-opus-5-6"] ?? rates["claude-opus-5"];
-    else if (groupId.startsWith("claude-")) r = rates["claude-sonnet"];
-    else if (groupId.startsWith("gemini-")) r = rates["gemini-neon"];
-    else r = rates["other"];
+    // Match longest configured prefix (e.g. "gemini-4-carbon" before "gemini", "claude-opus" before "claude")
+    const matchingPrefix = Object.keys(rates)
+      .filter((k) => k !== "other" && groupId.startsWith(k))
+      .sort((a, b) => b.length - a.length)[0];
+    r = (matchingPrefix ? rates[matchingPrefix] : undefined) ?? rates["other"];
   }
   if (!r) return 0;
   return (

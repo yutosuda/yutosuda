@@ -168,7 +168,7 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
             const sumTopDays = rest.reduce((a, g) => a + g.topDays, 0);
             return {
               id: "__other_overflow__",
-              label: `Other (+${rest.length})`,
+              label: `other (+${rest.length})`,
               colorDark: "#94a3b8",
               colorLight: "#64748b",
               tokens: {
@@ -355,7 +355,7 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
       `<rect x="${x.toFixed(1)}" y="${(y - 8).toFixed(1)}" width="9" height="9" rx="2.5" fill="${color}" />`,
     );
     parts.push(
-      `<text x="${(x + 15).toFixed(1)}" y="${y.toFixed(1)}" font-family="${FONT_SANS}" font-size="11" font-weight="500" fill="${palette.textPrimary}">${escapeXml(g.label)}</text>`,
+      `<text x="${(x + 15).toFixed(1)}" y="${y.toFixed(1)}" font-family="${FONT_MONO}" font-size="10.5" font-weight="500" fill="${palette.textPrimary}">${escapeXml(g.label)}</text>`,
     );
 
     const rightX = x + legendColW;
