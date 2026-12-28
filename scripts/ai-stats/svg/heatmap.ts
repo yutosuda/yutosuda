@@ -123,7 +123,9 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
       label: "MODELS USED",
       value: `${stats.modelsUsed}`,
       sub: topGroup
-        ? `Top: ${topGroup.label} (${formatPercent(topGroup.share)})`
+        ? stats.showCost
+          ? `${topGroup.label} (${formatPercent(topGroup.share)})`
+          : `Top: ${topGroup.label} (${formatPercent(topGroup.share)})`
         : "No models",
       accent: topGroup ? (theme === "dark" ? topGroup.colorDark : topGroup.colorLight) : undefined,
     },
@@ -169,7 +171,38 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
   const legendColGap = 20;
   const legendColW = (innerW - legendColGap) / legendCols;
   const legendRowH = 22;
-  const displayGroups = stats.groups.slice(0, 12);
+  const maxLegendItems = 12;
+  const displayGroups =
+    stats.groups.length <= maxLegendItems
+      ? stats.groups
+      : [
+          ...stats.groups.slice(0, maxLegendItems - 1),
+          (() => {
+            const rest = stats.groups.slice(maxLegendItems - 1);
+            const sumTokens = rest.reduce((a, g) => a + g.tokens.total, 0);
+            const sumTurns = rest.reduce((a, g) => a + g.tokens.turns, 0);
+            const sumTopDays = rest.reduce((a, g) => a + g.topDays, 0);
+            return {
+              id: "__other_overflow__",
+              label: `Other (+${rest.length})`,
+              colorDark: "#94a3b8",
+              colorLight: "#64748b",
+              tokens: {
+                input: 0,
+                output: 0,
+                cacheRead: 0,
+                cacheWrite: 0,
+                reasoning: 0,
+                total: sumTokens,
+                turns: sumTurns,
+              },
+              share: stats.totalTokens > 0 ? sumTokens / stats.totalTokens : 0,
+              topDays: sumTopDays,
+              activeDays: 0,
+              estimatedCostUsd: rest.reduce((a, g) => a + g.estimatedCostUsd, 0),
+            };
+          })(),
+        ];
   const legendRows = Math.ceil(displayGroups.length / legendCols);
   const totalH = Math.ceil(legendStartY + Math.max(1, legendRows) * legendRowH + 16);
 

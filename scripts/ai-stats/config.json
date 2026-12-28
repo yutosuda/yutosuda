@@ -30,7 +30,7 @@
     {
       "id": "claude-opus-5",
       "label": "Claude Opus 5",
-      "patterns": ["^claude-opus-5($|[^0-9])", "^claude-opus-"],
+      "patterns": ["^claude-opus-5($|-20)"],
       "colorDark": "#fb7185",
       "colorLight": "#e11d48"
     },
@@ -82,13 +82,6 @@
       "patterns": ["deepseek"],
       "colorDark": "#818cf8",
       "colorLight": "#4f46e5"
-    },
-    {
-      "id": "other",
-      "label": "Other",
-      "patterns": [".*"],
-      "colorDark": "#94a3b8",
-      "colorLight": "#64748b"
     }
   ],
   "estimatedRatesPerMillionUsd": {

@@ -44,9 +44,11 @@ bash scripts/ai-stats/sync.sh --dry-run
 
 ## Model Grouping & Colors
 
-Edit `scripts/ai-stats/config.json` to adjust:
+Unknown or newly released models (e.g., future `claude-opus-*`, `gemini-*`, `grok-*`, `qwen-*`, etc.) are automatically normalized into clean display names and assigned deterministic dark/light colors without needing to edit `config.json`.
 
-- `groups`: regex matchers, display labels, and dark/light colors
+Edit `scripts/ai-stats/config.json` only if you want to override:
+
+- `modelGroups`: custom regex matchers, display labels, and dark/light colors
 - `showCost`: toggle cost KPI (`false` by default; `SHOW_COST=true|false` overrides)
 - `minWeeks` / `maxWeeks`: auto-expanding heatmap span (26 to 52 weeks)
 - `timeZone`: day boundary timezone (default `Asia/Tokyo`)
