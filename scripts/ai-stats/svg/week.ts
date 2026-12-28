@@ -16,9 +16,6 @@ interface WeekPalette {
   barLabel: string;
   lineStroke: string;
   dotRing: string;
-  deltaUp: string;
-  deltaDown: string;
-  deltaFlat: string;
   labelPillBg: string;
 }
 
@@ -33,9 +30,6 @@ const PALETTES: Record<ThemeMode, WeekPalette> = {
     barLabel: "#7ee787",
     lineStroke: "#f59e0b",
     dotRing: "#0d1117",
-    deltaUp: "#3fb950",
-    deltaDown: "#f85149",
-    deltaFlat: "#8b949e",
     labelPillBg: "rgba(13, 17, 23, 0.86)",
   },
   light: {
@@ -48,9 +42,6 @@ const PALETTES: Record<ThemeMode, WeekPalette> = {
     barLabel: "#1a7f37",
     lineStroke: "#d97706",
     dotRing: "#ffffff",
-    deltaUp: "#1a7f37",
-    deltaDown: "#cf222e",
-    deltaFlat: "#57606a",
     labelPillBg: "rgba(255, 255, 255, 0.90)",
   },
 };
@@ -138,43 +129,6 @@ function buildMonotonePath(pts: Array<{ x: number; y: number }>): string {
   return d;
 }
 
-function formatDeltaBadge(
-  current: number,
-  prev: number,
-  deltaPct: number | null,
-  suffix: string,
-  palette: WeekPalette,
-): { text: string; color: string } {
-  if (deltaPct === null || !Number.isFinite(deltaPct) || prev <= 0) {
-    return { text: `— ${suffix}`, color: palette.deltaFlat };
-  }
-  if (deltaPct >= 500) {
-    const ratio = current / prev;
-    const label = ratio >= 10 ? `${Math.round(ratio)}×` : `${ratio.toFixed(1)}×`;
-    return { text: `▲ ${label} ${suffix}`, color: palette.deltaUp };
-  }
-  const rounded = Math.round(deltaPct);
-  if (rounded > 0) {
-    return { text: `▲ +${rounded}% ${suffix}`, color: palette.deltaUp };
-  }
-  if (rounded < 0) {
-    return { text: `▼ ${rounded}% ${suffix}`, color: palette.deltaDown };
-  }
-  return { text: `= 0% ${suffix}`, color: palette.deltaFlat };
-}
-
-function formatRatioBadge(
-  ratio: number | null,
-  palette: WeekPalette,
-): { text: string; color: string } {
-  if (ratio === null || !Number.isFinite(ratio)) {
-    return { text: "— vs 7d avg", color: palette.deltaFlat };
-  }
-  const color =
-    ratio >= 1.1 ? palette.deltaUp : ratio <= 0.7 ? palette.textSecondary : palette.deltaFlat;
-  return { text: `${ratio.toFixed(1)}× 7d avg`, color };
-}
-
 export function renderWeekSvg(stats: AggregatedStats, theme: ThemeMode): string {
   const palette = PALETTES[theme];
   const W = 724;
@@ -187,47 +141,26 @@ export function renderWeekSvg(stats: AggregatedStats, theme: ThemeMode): string 
   // Borderless KPI row
   const kpiLabelY = 14;
   const kpiValY = 44;
-  const kpiSubY = 61;
   const kpiColW = innerW / 4;
 
-  const tokDelta = formatDeltaBadge(
-    week.tokens7d,
-    week.tokensPrev7d,
-    week.tokensDeltaPct,
-    "vs prev 7d",
-    palette,
-  );
-  const tokRatio = formatRatioBadge(week.todayVsAvgRatio, palette);
-  const comDelta = formatDeltaBadge(
-    week.commits7d,
-    week.commitsPrev7d,
-    week.commitsDeltaPct,
-    "vs prev 7d",
-    palette,
-  );
-  const comRatio = formatRatioBadge(week.todayCommitsVsAvgRatio, palette);
-
   const kpis = [
-    { label: "7D TOKENS", value: formatCompactNumber(week.tokens7d), sub: tokDelta },
-    { label: "TODAY", value: formatCompactNumber(week.todayTokens), sub: tokRatio },
+    { label: "7D TOKENS", value: formatCompactNumber(week.tokens7d) },
+    { label: "TODAY", value: formatCompactNumber(week.todayTokens) },
     {
       label: "7D COMMITS",
       value: week.commits7d.toLocaleString("en-US"),
-      sub: comDelta,
     },
     {
       label: "TODAY",
       value: week.todayCommits.toLocaleString("en-US"),
-      sub: comRatio,
     },
   ];
 
   // Borderless chart geometry
-  const axisHeaderY = 90;
   const plotLeft = padX + 34;
   const plotRight = padX + innerW - 38;
   const plotW = plotRight - plotLeft;
-  const plotTop = axisHeaderY + 18;
+  const plotTop = 74;
   const plotH = 142;
   const plotBottom = plotTop + plotH;
   const legY = plotBottom + 44;
@@ -310,18 +243,7 @@ export function renderWeekSvg(stats: AggregatedStats, theme: ThemeMode): string 
     parts.push(
       `<text x="${x.toFixed(1)}" y="${kpiValY}" font-family="${FONT_SANS}" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="${palette.textPrimary}">${escapeXml(k.value)}</text>`,
     );
-    parts.push(
-      `<text x="${x.toFixed(1)}" y="${kpiSubY}" font-family="${FONT_MONO}" font-size="10" font-weight="600" fill="${k.sub.color}">${escapeXml(k.sub.text)}</text>`,
-    );
   });
-
-  // Axis unit headers
-  parts.push(
-    `<text x="${padX}" y="${axisHeaderY}" text-anchor="start" font-family="${FONT_MONO}" font-size="9" font-weight="600" letter-spacing="0.06em" fill="${palette.barLabel}">COMMITS</text>`,
-  );
-  parts.push(
-    `<text x="${W - padX}" y="${axisHeaderY}" text-anchor="end" font-family="${FONT_MONO}" font-size="9" font-weight="600" letter-spacing="0.06em" fill="${palette.lineStroke}">TOKENS${useLogScale ? " (LOG)" : ""}</text>`,
-  );
 
   // Horizontal grid lines + Left & Right Y ticks (4 steps: 0, 1/3, 2/3, 1)
   const ticks = [0, 1 / 3, 2 / 3, 1];
