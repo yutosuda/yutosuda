@@ -44,7 +44,7 @@ const PALETTES: Record<ThemeMode, WeekPalette> = {
     lineStroke: "#f59e0b",
     areaTop: "rgba(245, 158, 11, 0.24)",
     areaBottom: "rgba(245, 158, 11, 0.0)",
-    dotRing: "#0d1117",
+    dotRing: "#161b22",
     deltaUp: "#3fb950",
     deltaDown: "#f85149",
     deltaFlat: "#8b949e",
@@ -65,7 +65,7 @@ const PALETTES: Record<ThemeMode, WeekPalette> = {
     lineStroke: "#d97706",
     areaTop: "rgba(217, 119, 6, 0.20)",
     areaBottom: "rgba(217, 119, 6, 0.0)",
-    dotRing: "#ffffff",
+    dotRing: "#f6f8fa",
     deltaUp: "#1a7f37",
     deltaDown: "#cf222e",
     deltaFlat: "#57606a",
@@ -196,9 +196,8 @@ function formatRatioBadge(
 export function renderWeekSvg(stats: AggregatedStats, theme: ThemeMode): string {
   const palette = PALETTES[theme];
   const W = 724;
-  const H = 376;
-  const padX = 20;
-  const innerW = W - padX * 2; // 684
+  const padX = 2;
+  const innerW = W - padX * 2; // 720
 
   const week = stats.week;
   const days = week.days;
@@ -208,10 +207,10 @@ export function renderWeekSvg(stats: AggregatedStats, theme: ThemeMode): string 
     firstDay && lastDay ? `${firstDay.label} – ${lastDay.label}` : stats.today;
 
   // Header
-  const headerY = 20;
+  const headerY = 4;
 
   // KPI strip (4 cards)
-  const kpiY = 50;
+  const kpiY = 34;
   const kpiH = 62;
   const kpiGap = 10;
   const kpiW = (innerW - kpiGap * 3) / 4;
@@ -250,7 +249,8 @@ export function renderWeekSvg(stats: AggregatedStats, theme: ThemeMode): string 
 
   // Chart panel
   const panelY = kpiY + kpiH + 14;
-  const panelH = H - panelY - 18; // 232
+  const panelH = 232;
+  const H = panelY + panelH + 4;
 
   const plotLeft = padX + 46;
   const plotRight = padX + innerW - 50;
@@ -327,11 +327,6 @@ export function renderWeekSvg(stats: AggregatedStats, theme: ThemeMode): string 
     <stop offset="100%" stop-color="${palette.lineStroke}" stop-opacity="0.0" />
   </linearGradient>
 </defs>`);
-
-  // Outer card
-  parts.push(
-    `<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="12" fill="${palette.bg}" stroke="${palette.border}" />`,
-  );
 
   // Header
   parts.push(

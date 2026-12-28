@@ -92,15 +92,15 @@ function cellColor(
 export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): string {
   const palette = THEMES[theme];
   const W = 724;
-  const padX = 20;
-  const innerW = W - padX * 2; // 684
+  const padX = 2;
+  const innerW = W - padX * 2; // 720
 
   // Header
-  const headerY = 20;
+  const headerY = 4;
   const rangeLabel = `${formatMonthYear(stats.startDay)} – ${formatMonthYear(stats.endDay)}`;
 
   // KPI strip
-  const kpiY = 50;
+  const kpiY = 34;
   const kpiH = 62;
   const kpiGap = 10;
 
@@ -204,7 +204,7 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
           })(),
         ];
   const legendRows = Math.ceil(displayGroups.length / legendCols);
-  const totalH = Math.ceil(legendStartY + Math.max(1, legendRows) * legendRowH + 16);
+  const totalH = Math.ceil(legendStartY + Math.max(1, legendRows) * legendRowH + 4);
 
   const parts: string[] = [];
   parts.push(
@@ -215,11 +215,6 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
     <rect x="${padX}" y="${shareBarY}" width="${innerW}" height="${shareBarH}" rx="4" />
   </clipPath>
 </defs>`);
-
-  // Outer card background
-  parts.push(
-    `<rect x="0.5" y="0.5" width="${W - 1}" height="${totalH - 1}" rx="12" fill="${palette.bg}" stroke="${palette.border}" />`,
-  );
 
   // Header
   const headerDotColors = stats.groups
