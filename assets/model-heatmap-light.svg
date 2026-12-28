@@ -1,299 +1,291 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="724" height="510" viewBox="0 0 724 510" role="img" aria-label="AI Model Activity Heatmap">
+<svg xmlns="http://www.w3.org/2000/svg" width="724" height="484" viewBox="0 0 724 484" role="img" aria-label="AI Model Activity Heatmap">
 <defs>
   <clipPath id="share-bar-clip">
-    <rect x="2" y="348" width="720" height="8" rx="4" />
+    <rect x="0" y="324" width="724" height="6" rx="3" />
   </clipPath>
 </defs>
-<circle cx="6" cy="14" r="3.5" fill="#ca8a04" />
-<circle cx="15" cy="14" r="3.5" fill="#ea580c" />
-<circle cx="24" cy="14" r="3.5" fill="#db2777" />
-<text x="35" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.06em" fill="#1f2328">AI MODEL ACTIVITY</text>
-<text x="722" y="18" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">Jul 2026 – Dec 2026 · Updated 2026-12-28</text>
-<rect x="2.0" y="34" width="172.5" height="62" rx="8" fill="#f6f8fa" stroke="#e1e7ed" />
-<text x="14.0" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.06em" fill="#6e7781">TOTAL TOKENS</text>
-<text x="14.0" y="74" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#1f2328">33.9B</text>
-<text x="14.0" y="89" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" fill="#57606a">147.3K turns</text>
-<rect x="184.5" y="34" width="172.5" height="62" rx="8" fill="#f6f8fa" stroke="#e1e7ed" />
-<text x="196.5" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.06em" fill="#6e7781">ACTIVE DAYS</text>
-<text x="196.5" y="74" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#1f2328">96 days</text>
-<text x="196.5" y="89" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" fill="#57606a">Sep 1 – Dec 28</text>
-<rect x="367.0" y="34" width="172.5" height="62" rx="8" fill="#f6f8fa" stroke="#e1e7ed" />
-<text x="379.0" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.06em" fill="#6e7781">MODELS USED</text>
-<text x="379.0" y="74" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#1f2328">12</text>
-<circle cx="382.0" cy="85.5" r="3" fill="#ca8a04" />
-<text x="389.0" y="89" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" fill="#57606a">Claude Opus 5.5 (86.4%)</text>
-<rect x="549.5" y="34" width="172.5" height="62" rx="8" fill="#f6f8fa" stroke="#e1e7ed" />
-<text x="561.5" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.06em" fill="#6e7781">EST. API VALUE</text>
-<text x="561.5" y="74" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#1f2328">$66,772</text>
-<text x="561.5" y="89" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" fill="#57606a">List-price estimate</text>
-<rect x="2" y="110" width="720" height="222.0" rx="8" fill="#f6f8fa" stroke="#e1e7ed" />
-<text x="60.0" y="177.2" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" fill="#6e7781">Mon</text>
-<text x="60.0" y="225.2" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" fill="#6e7781">Wed</text>
-<text x="60.0" y="273.2" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" fill="#6e7781">Fri</text>
-<text x="66.0" y="134.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Jul</text>
-<text x="138.0" y="134.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Aug</text>
-<text x="258.0" y="134.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Sep</text>
-<text x="354.0" y="134.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Oct</text>
-<text x="474.0" y="134.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Nov</text>
-<text x="570.0" y="134.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Dec</text>
-<rect x="66.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-05: No activity</title></rect>
-<rect x="66.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-06: No activity</title></rect>
-<rect x="66.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-07: No activity</title></rect>
-<rect x="66.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-08: No activity</title></rect>
-<rect x="66.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-09: No activity</title></rect>
-<rect x="66.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-10: No activity</title></rect>
-<rect x="66.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-11: No activity</title></rect>
-<rect x="90.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-12: No activity</title></rect>
-<rect x="90.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-13: No activity</title></rect>
-<rect x="90.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-14: No activity</title></rect>
-<rect x="90.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-15: No activity</title></rect>
-<rect x="90.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-16: No activity</title></rect>
-<rect x="90.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-17: No activity</title></rect>
-<rect x="90.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-18: No activity</title></rect>
-<rect x="114.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-19: No activity</title></rect>
-<rect x="114.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-20: No activity</title></rect>
-<rect x="114.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-21: No activity</title></rect>
-<rect x="114.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-22: No activity</title></rect>
-<rect x="114.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-23: No activity</title></rect>
-<rect x="114.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-24: No activity</title></rect>
-<rect x="114.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-25: No activity</title></rect>
-<rect x="138.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-26: No activity</title></rect>
-<rect x="138.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-27: No activity</title></rect>
-<rect x="138.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-28: No activity</title></rect>
-<rect x="138.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-29: No activity</title></rect>
-<rect x="138.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-30: No activity</title></rect>
-<rect x="138.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-31: No activity</title></rect>
-<rect x="138.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-01: No activity</title></rect>
-<rect x="162.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-02: No activity</title></rect>
-<rect x="162.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-03: No activity</title></rect>
-<rect x="162.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-04: No activity</title></rect>
-<rect x="162.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-05: No activity</title></rect>
-<rect x="162.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-06: No activity</title></rect>
-<rect x="162.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-07: No activity</title></rect>
-<rect x="162.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-08: No activity</title></rect>
-<rect x="186.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-09: No activity</title></rect>
-<rect x="186.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-10: No activity</title></rect>
-<rect x="186.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-11: No activity</title></rect>
-<rect x="186.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-12: No activity</title></rect>
-<rect x="186.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-13: No activity</title></rect>
-<rect x="186.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-14: No activity</title></rect>
-<rect x="186.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-15: No activity</title></rect>
-<rect x="210.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-16: No activity</title></rect>
-<rect x="210.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-17: No activity</title></rect>
-<rect x="210.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-18: No activity</title></rect>
-<rect x="210.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-19: No activity</title></rect>
-<rect x="210.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-20: No activity</title></rect>
-<rect x="210.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-21: No activity</title></rect>
-<rect x="210.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-22: No activity</title></rect>
-<rect x="234.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-23: No activity</title></rect>
-<rect x="234.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-24: No activity</title></rect>
-<rect x="234.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-25: No activity</title></rect>
-<rect x="234.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-26: No activity</title></rect>
-<rect x="234.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-27: No activity</title></rect>
-<rect x="234.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-28: No activity</title></rect>
-<rect x="234.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-29: No activity</title></rect>
-<rect x="258.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-30: No activity</title></rect>
-<rect x="258.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-31: No activity</title></rect>
-<rect x="258.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#ef89a0"><title>2026-09-01: Claude Opus 5 (37.2M tokens, 204 turns)</title></rect>
-<rect x="258.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#f7c0cc"><title>2026-09-02: Claude Opus 5 (1.4M tokens, 17 turns)</title></rect>
-<rect x="258.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#e85374"><title>2026-09-03: Claude Opus 5 (85.1M tokens, 313 turns)</title></rect>
-<rect x="258.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#ef89a0"><title>2026-09-04: Claude Opus 5 (31.4M tokens, 129 turns)</title></rect>
-<rect x="258.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-05: No activity</title></rect>
-<rect x="282.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-06: No activity</title></rect>
-<rect x="282.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-07: No activity</title></rect>
-<rect x="282.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-08: No activity</title></rect>
-<rect x="282.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#ef89a0"><title>2026-09-09: Claude Opus 5 (44.8M tokens, 148 turns)</title></rect>
-<rect x="282.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#ef89a0"><title>2026-09-10: Claude Opus 5 (12.8M tokens, 34 turns)</title></rect>
-<rect x="282.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#f7c0cc"><title>2026-09-11: Claude Opus 5 (970.3K tokens, 7 turns)</title></rect>
-<rect x="282.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-12: No activity</title></rect>
-<rect x="306.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-13: No activity</title></rect>
-<rect x="306.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-14: No activity</title></rect>
-<rect x="306.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-15: No activity</title></rect>
-<rect x="306.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#f7c0cc"><title>2026-09-16: Claude Opus 5 (3.1M tokens, 29 turns)</title></rect>
-<rect x="306.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#e85374"><title>2026-09-17: Claude Opus 5 (77.4M tokens, 438 turns)</title></rect>
-<rect x="306.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#ef89a0"><title>2026-09-18: Claude Opus 5 (15.1M tokens, 179 turns)</title></rect>
-<rect x="306.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-19: No activity</title></rect>
-<rect x="330.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-20: No activity</title></rect>
-<rect x="330.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-21: No activity</title></rect>
-<rect x="330.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-22: No activity</title></rect>
-<rect x="330.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-23: No activity</title></rect>
-<rect x="330.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#f0deb9"><title>2026-09-24: Claude Opus 5.5 (787.4K tokens, 12 turns)</title></rect>
-<rect x="330.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#e3c27c"><title>2026-09-25: Claude Opus 5.5 (21.0M tokens, 256 turns)</title></rect>
-<rect x="330.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-26: No activity</title></rect>
-<rect x="354.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-27: No activity</title></rect>
-<rect x="354.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#e3c27c"><title>2026-09-28: Claude Opus 5.5 (19.0M tokens, 176 turns)</title></rect>
-<rect x="354.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#e3c27c"><title>2026-09-29: Claude Opus 5.5 (33.5M tokens, 295 turns)</title></rect>
-<rect x="354.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#d7a640"><title>2026-09-30: Claude Opus 5.5 (130.6M tokens, 649 turns)</title></rect>
-<rect x="354.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#d7a640"><title>2026-10-01: Claude Opus 5.5 (198.1M tokens, 868 turns)</title></rect>
-<rect x="354.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#d7a640"><title>2026-10-02: Claude Opus 5.5 (263.8M tokens, 731 turns)</title></rect>
-<rect x="354.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-10-03: No activity</title></rect>
-<rect x="378.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-10-04: No activity</title></rect>
-<rect x="378.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-10-05: Claude Opus 5.5 (900.8M tokens, 3,003 turns)</title></rect>
-<rect x="378.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-10-06: Claude Opus 5.5 (804.0M tokens, 4,607 turns)</title></rect>
-<rect x="378.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-10-07: Claude Opus 5.5 (1.47B tokens, 9,788 turns)</title></rect>
-<rect x="378.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-10-08: Claude Opus 5.5 (1.54B tokens, 8,630 turns)</title></rect>
-<rect x="378.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-10-09: Claude Opus 5.5 (1.27B tokens, 6,169 turns)</title></rect>
-<rect x="378.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-10-10: No activity</title></rect>
-<rect x="402.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-10-11: No activity</title></rect>
-<rect x="402.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#f5c3d9"><title>2026-10-12: Claude Sonnet (1.3M tokens, 17 turns)</title></rect>
-<rect x="402.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-10-13: Claude Opus 5.5 (620.9M tokens, 2,068 turns)</title></rect>
-<rect x="402.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#d7a640"><title>2026-10-14: Claude Opus 5.5 (251.7M tokens, 2,206 turns)</title></rect>
-<rect x="402.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#d7a640"><title>2026-10-15: Claude Opus 5.5 (228.6M tokens, 840 turns)</title></rect>
-<rect x="402.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#d7a640"><title>2026-10-16: Claude Opus 5.5 (330.1M tokens, 3,184 turns)</title></rect>
-<rect x="402.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#e3c27c"><title>2026-10-17: Claude Opus 5.5 (6.1M tokens, 64 turns)</title></rect>
-<rect x="426.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-10-18: No activity</title></rect>
-<rect x="426.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-10-19: Claude Opus 5.5 (1.21B tokens, 6,367 turns)</title></rect>
-<rect x="426.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-10-20: Claude Opus 5.5 (2.09B tokens, 9,625 turns)</title></rect>
-<rect x="426.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#e3c27c"><title>2026-10-21: Claude Opus 5.5 (72.3M tokens, 595 turns)</title></rect>
-<rect x="426.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#e3c27c"><title>2026-10-22: Claude Opus 5.5 (32.1M tokens, 229 turns)</title></rect>
-<rect x="426.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#d7a640"><title>2026-10-23: Claude Opus 5.5 (198.8M tokens, 525 turns)</title></rect>
-<rect x="426.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-10-24: No activity</title></rect>
-<rect x="450.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#d7a640"><title>2026-10-25: Claude Opus 5.5 (449.6M tokens, 1,155 turns)</title></rect>
-<rect x="450.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-10-26: Claude Opus 5.5 (1.12B tokens, 2,650 turns)</title></rect>
-<rect x="450.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-10-27: Claude Opus 5.5 (575.6M tokens, 1,595 turns)</title></rect>
-<rect x="450.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-10-28: Claude Opus 5.5 (577.9M tokens, 1,615 turns)</title></rect>
-<rect x="450.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-10-29: Claude Opus 5.5 (1.04B tokens, 3,007 turns)</title></rect>
-<rect x="450.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#d7a640"><title>2026-10-30: Claude Opus 5.5 (451.9M tokens, 1,373 turns)</title></rect>
-<rect x="450.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#f0deb9"><title>2026-10-31: Claude Opus 5.5 (1.5M tokens, 35 turns)</title></rect>
-<rect x="474.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#e3c27c"><title>2026-11-01: Claude Opus 5.5 (19.3M tokens, 94 turns)</title></rect>
-<rect x="474.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-11-02: Claude Opus 5.5 (620.6M tokens, 2,426 turns)</title></rect>
-<rect x="474.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#d7a640"><title>2026-11-03: Claude Opus 5.5 (362.6M tokens, 2,250 turns)</title></rect>
-<rect x="474.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#d7a640"><title>2026-11-04: Claude Opus 5.5 (474.0M tokens, 3,099 turns)</title></rect>
-<rect x="474.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-11-05: Claude Opus 5.5 (578.4M tokens, 2,050 turns)</title></rect>
-<rect x="474.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#d7a640"><title>2026-11-06: Claude Opus 5.5 (356.5M tokens, 1,191 turns)</title></rect>
-<rect x="474.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#e3c27c"><title>2026-11-07: Claude Opus 5.5 (4.9M tokens, 18 turns)</title></rect>
-<rect x="498.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#e3c27c"><title>2026-11-08: Claude Opus 5.5 (71.8M tokens, 380 turns)</title></rect>
-<rect x="498.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#d7a640"><title>2026-11-09: Claude Opus 5.5 (254.9M tokens, 2,051 turns)</title></rect>
-<rect x="498.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-11-10: Claude Opus 5.5 (606.9M tokens, 2,193 turns)</title></rect>
-<rect x="498.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#e3c27c"><title>2026-11-11: Claude Opus 5.5 (56.7M tokens, 475 turns)</title></rect>
-<rect x="498.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#d7a640"><title>2026-11-12: Claude Opus 5.5 (230.5M tokens, 1,513 turns)</title></rect>
-<rect x="498.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-11-13: Claude Opus 5.5 (848.8M tokens, 4,143 turns)</title></rect>
-<rect x="498.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#d7a640"><title>2026-11-14: Claude Opus 5.5 (283.4M tokens, 1,819 turns)</title></rect>
-<rect x="522.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#dac8fa"><title>2026-11-15: Claude Fable (376.7K tokens, 4 turns)</title></rect>
-<rect x="522.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#e3c27c"><title>2026-11-16: Claude Opus 5.5 (8.2M tokens, 46 turns)</title></rect>
-<rect x="522.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#d7a640"><title>2026-11-17: Claude Opus 5.5 (356.8M tokens, 1,032 turns)</title></rect>
-<rect x="522.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-11-18: Claude Opus 5.5 (507.3M tokens, 1,878 turns)</title></rect>
-<rect x="522.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#9b69f1"><title>2026-11-19: Claude Fable (327.5M tokens, 1,188 turns)</title></rect>
-<rect x="522.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#d7a640"><title>2026-11-20: Claude Opus 5.5 (319.1M tokens, 1,522 turns)</title></rect>
-<rect x="522.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#e3c27c"><title>2026-11-21: Claude Opus 5.5 (52.8M tokens, 107 turns)</title></rect>
-<rect x="546.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-11-22: No activity</title></rect>
-<rect x="546.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#d7a640"><title>2026-11-23: Claude Opus 5.5 (471.0M tokens, 1,319 turns)</title></rect>
-<rect x="546.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-11-24: Claude Opus 5.5 (1.13B tokens, 4,047 turns)</title></rect>
-<rect x="546.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-11-25: Claude Opus 5.5 (2.25B tokens, 8,186 turns)</title></rect>
-<rect x="546.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-11-26: Claude Opus 5.5 (2.01B tokens, 7,360 turns)</title></rect>
-<rect x="546.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#f0deb9"><title>2026-11-27: Claude Opus 5.5 (4.1M tokens, 34 turns)</title></rect>
-<rect x="546.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#f0deb9"><title>2026-11-28: Claude Opus 5.5 (286.9K tokens, 3 turns)</title></rect>
-<rect x="570.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-11-29: No activity</title></rect>
-<rect x="570.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#f0deb9"><title>2026-11-30: Claude Opus 5.5 (389.2K tokens, 4 turns)</title></rect>
-<rect x="570.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-12-01: Claude Opus 5.5 (666.2M tokens, 2,464 turns)</title></rect>
-<rect x="570.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-12-02: Claude Opus 5.5 (949.5M tokens, 3,779 turns)</title></rect>
-<rect x="570.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#ca8a04"><title>2026-12-03: Claude Opus 5.5 (809.3M tokens, 2,426 turns)</title></rect>
-<rect x="570.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#f0deb9"><title>2026-12-04: Claude Opus 5.5 (940.0K tokens, 9 turns)</title></rect>
-<rect x="570.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#f0deb9"><title>2026-12-05: Claude Opus 5.5 (499.1K tokens, 5 turns)</title></rect>
-<rect x="594.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#f0deb9"><title>2026-12-06: Claude Opus 5.5 (395.6K tokens, 4 turns)</title></rect>
-<rect x="594.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#d7a640"><title>2026-12-07: Claude Opus 5.5 (166.2M tokens, 724 turns)</title></rect>
-<rect x="594.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#e3c27c"><title>2026-12-08: Claude Opus 5.5 (9.7M tokens, 57 turns)</title></rect>
-<rect x="594.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#d7a640"><title>2026-12-09: Claude Opus 5.5 (106.2M tokens, 515 turns)</title></rect>
-<rect x="594.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#e3c27c"><title>2026-12-10: Claude Opus 5.5 (14.7M tokens, 67 turns)</title></rect>
-<rect x="594.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#e3c27c"><title>2026-12-11: Claude Opus 5.5 (25.1M tokens, 141 turns)</title></rect>
-<rect x="594.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#f0deb9"><title>2026-12-12: Claude Opus 5.5 (500.6K tokens, 5 turns)</title></rect>
-<rect x="618.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#f0deb9"><title>2026-12-13: Claude Opus 5.5 (392.9K tokens, 4 turns)</title></rect>
-<rect x="618.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#f0deb9"><title>2026-12-14: Claude Opus 5.5 (393.8K tokens, 4 turns)</title></rect>
-<rect x="618.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#f0deb9"><title>2026-12-15: Claude Opus 5.5 (391.2K tokens, 4 turns)</title></rect>
-<rect x="618.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#f0deb9"><title>2026-12-16: Claude Opus 5.5 (396.4K tokens, 4 turns)</title></rect>
-<rect x="618.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#bb99f6"><title>2026-12-17: Claude Fable (6.5M tokens, 45 turns)</title></rect>
-<rect x="618.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#dac8fa"><title>2026-12-18: Claude Fable (623.1K tokens, 6 turns)</title></rect>
-<rect x="618.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#dac8fa"><title>2026-12-19: Claude Fable (521.6K tokens, 5 turns)</title></rect>
-<rect x="642.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#dac8fa"><title>2026-12-20: Claude Fable (535.1K tokens, 5 turns)</title></rect>
-<rect x="642.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#b8ddef"><title>2026-12-21: Gemini Neon (1.3M tokens, 19 turns)</title></rect>
-<rect x="642.0" y="188.0" width="20.0" height="20.0" rx="4" fill="#dac8fa"><title>2026-12-22: Claude Fable (440.7K tokens, 4 turns)</title></rect>
-<rect x="642.0" y="212.0" width="20.0" height="20.0" rx="4" fill="#7bbfe2"><title>2026-12-23: Gemini Neon (11.5M tokens, 82 turns)</title></rect>
-<rect x="642.0" y="236.0" width="20.0" height="20.0" rx="4" fill="#dac8fa"><title>2026-12-24: Claude Fable (510.2K tokens, 5 turns)</title></rect>
-<rect x="642.0" y="260.0" width="20.0" height="20.0" rx="4" fill="#ea580c"><title>2026-12-25: Claude Opus 5.6 (2.36B tokens, 10,800 turns)</title></rect>
-<rect x="642.0" y="284.0" width="20.0" height="20.0" rx="4" fill="#f4a881"><title>2026-12-26: Claude Opus 5.6 (75.3M tokens, 356 turns)</title></rect>
-<rect x="666.0" y="140.0" width="20.0" height="20.0" rx="4" fill="#f4a881"><title>2026-12-27: Claude Opus 5.6 (28.5M tokens, 145 turns)</title></rect>
-<rect x="666.0" y="164.0" width="20.0" height="20.0" rx="4" fill="#5988f0"><title>2026-12-28: Gemini Carbon (275.9M tokens, 1,398 turns)</title></rect>
-<text x="16" y="320.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" fill="#6e7781">Hue = top model of the day · Shade = daily token volume (log quartiles)</text>
-<text x="611.0" y="320.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" fill="#6e7781">Less</text>
-<rect x="615.0" y="312.0" width="9" height="9" rx="2" fill="#ebedf0" />
-<rect x="627.0" y="312.0" width="9" height="9" rx="2" fill="#cfd6df" />
-<rect x="639.0" y="312.0" width="9" height="9" rx="2" fill="#9ba7b8" />
-<rect x="651.0" y="312.0" width="9" height="9" rx="2" fill="#657489" />
-<rect x="663.0" y="312.0" width="9" height="9" rx="2" fill="#2f3a4a" />
-<text x="676.0" y="320.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" fill="#6e7781">More</text>
-<rect x="2" y="348" width="720" height="8" rx="4" fill="#ebedf0" />
+<text x="0.0" y="14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#6e7781">TOKENS</text>
+<text x="0.0" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">33.9B</text>
+<text x="0.0" y="61" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606a">147.4K turns</text>
+<text x="181.0" y="14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#6e7781">COST</text>
+<text x="181.0" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">$66,775</text>
+<text x="181.0" y="61" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606a">Est. API value</text>
+<text x="362.0" y="14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#6e7781">MODELS</text>
+<text x="362.0" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">12</text>
+<circle cx="365.5" cy="57.5" r="3" fill="#ca8a04" />
+<text x="372.0" y="61" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606a">Claude Opus 5.5 (86.4%)</text>
+<text x="543.0" y="14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#6e7781">ACTIVE DAYS</text>
+<text x="543.0" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">96</text>
+<text x="543.0" y="61" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606a">Sep 1 – Dec 28</text>
+<text x="0" y="88" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.08em" fill="#6e7781">HUE = TOP MODEL · SHADE = DAILY TOKENS</text>
+<text x="724" y="88" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#6e7781">Jul 2026 – Dec 2026</text>
+<text x="33.0" y="156.2" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" fill="#6e7781">Mon</text>
+<text x="33.0" y="208.2" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" fill="#6e7781">Wed</text>
+<text x="33.0" y="260.2" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" fill="#6e7781">Fri</text>
+<text x="40.0" y="110.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Jul</text>
+<text x="118.0" y="110.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Aug</text>
+<text x="248.0" y="110.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Sep</text>
+<text x="352.0" y="110.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Oct</text>
+<text x="482.0" y="110.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Nov</text>
+<text x="586.0" y="110.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Dec</text>
+<rect x="40.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-05: No activity</title></rect>
+<rect x="40.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-06: No activity</title></rect>
+<rect x="40.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-07: No activity</title></rect>
+<rect x="40.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-08: No activity</title></rect>
+<rect x="40.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-09: No activity</title></rect>
+<rect x="40.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-10: No activity</title></rect>
+<rect x="40.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-11: No activity</title></rect>
+<rect x="66.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-12: No activity</title></rect>
+<rect x="66.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-13: No activity</title></rect>
+<rect x="66.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-14: No activity</title></rect>
+<rect x="66.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-15: No activity</title></rect>
+<rect x="66.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-16: No activity</title></rect>
+<rect x="66.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-17: No activity</title></rect>
+<rect x="66.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-18: No activity</title></rect>
+<rect x="92.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-19: No activity</title></rect>
+<rect x="92.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-20: No activity</title></rect>
+<rect x="92.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-21: No activity</title></rect>
+<rect x="92.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-22: No activity</title></rect>
+<rect x="92.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-23: No activity</title></rect>
+<rect x="92.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-24: No activity</title></rect>
+<rect x="92.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-25: No activity</title></rect>
+<rect x="118.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-26: No activity</title></rect>
+<rect x="118.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-27: No activity</title></rect>
+<rect x="118.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-28: No activity</title></rect>
+<rect x="118.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-29: No activity</title></rect>
+<rect x="118.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-30: No activity</title></rect>
+<rect x="118.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-07-31: No activity</title></rect>
+<rect x="118.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-01: No activity</title></rect>
+<rect x="144.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-02: No activity</title></rect>
+<rect x="144.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-03: No activity</title></rect>
+<rect x="144.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-04: No activity</title></rect>
+<rect x="144.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-05: No activity</title></rect>
+<rect x="144.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-06: No activity</title></rect>
+<rect x="144.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-07: No activity</title></rect>
+<rect x="144.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-08: No activity</title></rect>
+<rect x="170.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-09: No activity</title></rect>
+<rect x="170.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-10: No activity</title></rect>
+<rect x="170.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-11: No activity</title></rect>
+<rect x="170.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-12: No activity</title></rect>
+<rect x="170.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-13: No activity</title></rect>
+<rect x="170.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-14: No activity</title></rect>
+<rect x="170.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-15: No activity</title></rect>
+<rect x="196.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-16: No activity</title></rect>
+<rect x="196.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-17: No activity</title></rect>
+<rect x="196.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-18: No activity</title></rect>
+<rect x="196.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-19: No activity</title></rect>
+<rect x="196.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-20: No activity</title></rect>
+<rect x="196.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-21: No activity</title></rect>
+<rect x="196.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-22: No activity</title></rect>
+<rect x="222.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-23: No activity</title></rect>
+<rect x="222.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-24: No activity</title></rect>
+<rect x="222.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-25: No activity</title></rect>
+<rect x="222.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-26: No activity</title></rect>
+<rect x="222.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-27: No activity</title></rect>
+<rect x="222.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-28: No activity</title></rect>
+<rect x="222.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-29: No activity</title></rect>
+<rect x="248.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-30: No activity</title></rect>
+<rect x="248.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-08-31: No activity</title></rect>
+<rect x="248.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#ef89a0"><title>2026-09-01: Claude Opus 5 (37.2M tokens, 204 turns)</title></rect>
+<rect x="248.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#f7c0cc"><title>2026-09-02: Claude Opus 5 (1.4M tokens, 17 turns)</title></rect>
+<rect x="248.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#e85374"><title>2026-09-03: Claude Opus 5 (85.1M tokens, 313 turns)</title></rect>
+<rect x="248.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#ef89a0"><title>2026-09-04: Claude Opus 5 (31.4M tokens, 129 turns)</title></rect>
+<rect x="248.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-05: No activity</title></rect>
+<rect x="274.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-06: No activity</title></rect>
+<rect x="274.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-07: No activity</title></rect>
+<rect x="274.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-08: No activity</title></rect>
+<rect x="274.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#ef89a0"><title>2026-09-09: Claude Opus 5 (44.8M tokens, 148 turns)</title></rect>
+<rect x="274.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#ef89a0"><title>2026-09-10: Claude Opus 5 (12.8M tokens, 34 turns)</title></rect>
+<rect x="274.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#f7c0cc"><title>2026-09-11: Claude Opus 5 (970.3K tokens, 7 turns)</title></rect>
+<rect x="274.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-12: No activity</title></rect>
+<rect x="300.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-13: No activity</title></rect>
+<rect x="300.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-14: No activity</title></rect>
+<rect x="300.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-15: No activity</title></rect>
+<rect x="300.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#f7c0cc"><title>2026-09-16: Claude Opus 5 (3.1M tokens, 29 turns)</title></rect>
+<rect x="300.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#e85374"><title>2026-09-17: Claude Opus 5 (77.4M tokens, 438 turns)</title></rect>
+<rect x="300.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#ef89a0"><title>2026-09-18: Claude Opus 5 (15.1M tokens, 179 turns)</title></rect>
+<rect x="300.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-19: No activity</title></rect>
+<rect x="326.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-20: No activity</title></rect>
+<rect x="326.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-21: No activity</title></rect>
+<rect x="326.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-22: No activity</title></rect>
+<rect x="326.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-23: No activity</title></rect>
+<rect x="326.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#f0deb9"><title>2026-09-24: Claude Opus 5.5 (787.4K tokens, 12 turns)</title></rect>
+<rect x="326.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#e3c27c"><title>2026-09-25: Claude Opus 5.5 (21.0M tokens, 256 turns)</title></rect>
+<rect x="326.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-26: No activity</title></rect>
+<rect x="352.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-09-27: No activity</title></rect>
+<rect x="352.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#e3c27c"><title>2026-09-28: Claude Opus 5.5 (19.0M tokens, 176 turns)</title></rect>
+<rect x="352.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#e3c27c"><title>2026-09-29: Claude Opus 5.5 (33.5M tokens, 295 turns)</title></rect>
+<rect x="352.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#d7a640"><title>2026-09-30: Claude Opus 5.5 (130.6M tokens, 649 turns)</title></rect>
+<rect x="352.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#d7a640"><title>2026-10-01: Claude Opus 5.5 (198.1M tokens, 868 turns)</title></rect>
+<rect x="352.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#d7a640"><title>2026-10-02: Claude Opus 5.5 (263.8M tokens, 731 turns)</title></rect>
+<rect x="352.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-10-03: No activity</title></rect>
+<rect x="378.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-10-04: No activity</title></rect>
+<rect x="378.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-10-05: Claude Opus 5.5 (900.8M tokens, 3,003 turns)</title></rect>
+<rect x="378.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-10-06: Claude Opus 5.5 (804.0M tokens, 4,607 turns)</title></rect>
+<rect x="378.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-10-07: Claude Opus 5.5 (1.47B tokens, 9,788 turns)</title></rect>
+<rect x="378.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-10-08: Claude Opus 5.5 (1.54B tokens, 8,630 turns)</title></rect>
+<rect x="378.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-10-09: Claude Opus 5.5 (1.27B tokens, 6,169 turns)</title></rect>
+<rect x="378.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-10-10: No activity</title></rect>
+<rect x="404.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-10-11: No activity</title></rect>
+<rect x="404.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#f5c3d9"><title>2026-10-12: Claude Sonnet (1.3M tokens, 17 turns)</title></rect>
+<rect x="404.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-10-13: Claude Opus 5.5 (620.9M tokens, 2,068 turns)</title></rect>
+<rect x="404.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#d7a640"><title>2026-10-14: Claude Opus 5.5 (251.7M tokens, 2,206 turns)</title></rect>
+<rect x="404.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#d7a640"><title>2026-10-15: Claude Opus 5.5 (228.6M tokens, 840 turns)</title></rect>
+<rect x="404.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#d7a640"><title>2026-10-16: Claude Opus 5.5 (330.1M tokens, 3,184 turns)</title></rect>
+<rect x="404.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#e3c27c"><title>2026-10-17: Claude Opus 5.5 (6.1M tokens, 64 turns)</title></rect>
+<rect x="430.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-10-18: No activity</title></rect>
+<rect x="430.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-10-19: Claude Opus 5.5 (1.21B tokens, 6,367 turns)</title></rect>
+<rect x="430.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-10-20: Claude Opus 5.5 (2.09B tokens, 9,625 turns)</title></rect>
+<rect x="430.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#e3c27c"><title>2026-10-21: Claude Opus 5.5 (72.3M tokens, 595 turns)</title></rect>
+<rect x="430.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#e3c27c"><title>2026-10-22: Claude Opus 5.5 (32.1M tokens, 229 turns)</title></rect>
+<rect x="430.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#d7a640"><title>2026-10-23: Claude Opus 5.5 (198.8M tokens, 525 turns)</title></rect>
+<rect x="430.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-10-24: No activity</title></rect>
+<rect x="456.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#d7a640"><title>2026-10-25: Claude Opus 5.5 (449.6M tokens, 1,155 turns)</title></rect>
+<rect x="456.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-10-26: Claude Opus 5.5 (1.12B tokens, 2,650 turns)</title></rect>
+<rect x="456.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-10-27: Claude Opus 5.5 (575.6M tokens, 1,595 turns)</title></rect>
+<rect x="456.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-10-28: Claude Opus 5.5 (577.9M tokens, 1,615 turns)</title></rect>
+<rect x="456.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-10-29: Claude Opus 5.5 (1.04B tokens, 3,007 turns)</title></rect>
+<rect x="456.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#d7a640"><title>2026-10-30: Claude Opus 5.5 (451.9M tokens, 1,373 turns)</title></rect>
+<rect x="456.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#f0deb9"><title>2026-10-31: Claude Opus 5.5 (1.5M tokens, 35 turns)</title></rect>
+<rect x="482.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#e3c27c"><title>2026-11-01: Claude Opus 5.5 (19.3M tokens, 94 turns)</title></rect>
+<rect x="482.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-11-02: Claude Opus 5.5 (620.6M tokens, 2,426 turns)</title></rect>
+<rect x="482.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#d7a640"><title>2026-11-03: Claude Opus 5.5 (362.6M tokens, 2,250 turns)</title></rect>
+<rect x="482.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#d7a640"><title>2026-11-04: Claude Opus 5.5 (474.0M tokens, 3,099 turns)</title></rect>
+<rect x="482.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-11-05: Claude Opus 5.5 (578.4M tokens, 2,050 turns)</title></rect>
+<rect x="482.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#d7a640"><title>2026-11-06: Claude Opus 5.5 (356.5M tokens, 1,191 turns)</title></rect>
+<rect x="482.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#e3c27c"><title>2026-11-07: Claude Opus 5.5 (4.9M tokens, 18 turns)</title></rect>
+<rect x="508.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#e3c27c"><title>2026-11-08: Claude Opus 5.5 (71.8M tokens, 380 turns)</title></rect>
+<rect x="508.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#d7a640"><title>2026-11-09: Claude Opus 5.5 (254.9M tokens, 2,051 turns)</title></rect>
+<rect x="508.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-11-10: Claude Opus 5.5 (606.9M tokens, 2,193 turns)</title></rect>
+<rect x="508.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#e3c27c"><title>2026-11-11: Claude Opus 5.5 (56.7M tokens, 475 turns)</title></rect>
+<rect x="508.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#d7a640"><title>2026-11-12: Claude Opus 5.5 (230.5M tokens, 1,513 turns)</title></rect>
+<rect x="508.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-11-13: Claude Opus 5.5 (848.8M tokens, 4,143 turns)</title></rect>
+<rect x="508.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#d7a640"><title>2026-11-14: Claude Opus 5.5 (283.4M tokens, 1,819 turns)</title></rect>
+<rect x="534.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#dac8fa"><title>2026-11-15: Claude Fable (376.7K tokens, 4 turns)</title></rect>
+<rect x="534.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#e3c27c"><title>2026-11-16: Claude Opus 5.5 (8.2M tokens, 46 turns)</title></rect>
+<rect x="534.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#d7a640"><title>2026-11-17: Claude Opus 5.5 (356.8M tokens, 1,032 turns)</title></rect>
+<rect x="534.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-11-18: Claude Opus 5.5 (507.3M tokens, 1,878 turns)</title></rect>
+<rect x="534.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#9b69f1"><title>2026-11-19: Claude Fable (327.5M tokens, 1,188 turns)</title></rect>
+<rect x="534.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#d7a640"><title>2026-11-20: Claude Opus 5.5 (319.1M tokens, 1,522 turns)</title></rect>
+<rect x="534.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#e3c27c"><title>2026-11-21: Claude Opus 5.5 (52.8M tokens, 107 turns)</title></rect>
+<rect x="560.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-11-22: No activity</title></rect>
+<rect x="560.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#d7a640"><title>2026-11-23: Claude Opus 5.5 (471.0M tokens, 1,319 turns)</title></rect>
+<rect x="560.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-11-24: Claude Opus 5.5 (1.13B tokens, 4,047 turns)</title></rect>
+<rect x="560.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-11-25: Claude Opus 5.5 (2.25B tokens, 8,186 turns)</title></rect>
+<rect x="560.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-11-26: Claude Opus 5.5 (2.01B tokens, 7,360 turns)</title></rect>
+<rect x="560.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#f0deb9"><title>2026-11-27: Claude Opus 5.5 (4.1M tokens, 34 turns)</title></rect>
+<rect x="560.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#f0deb9"><title>2026-11-28: Claude Opus 5.5 (286.9K tokens, 3 turns)</title></rect>
+<rect x="586.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2026-11-29: No activity</title></rect>
+<rect x="586.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#f0deb9"><title>2026-11-30: Claude Opus 5.5 (389.2K tokens, 4 turns)</title></rect>
+<rect x="586.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-12-01: Claude Opus 5.5 (666.2M tokens, 2,464 turns)</title></rect>
+<rect x="586.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-12-02: Claude Opus 5.5 (949.5M tokens, 3,779 turns)</title></rect>
+<rect x="586.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#ca8a04"><title>2026-12-03: Claude Opus 5.5 (809.3M tokens, 2,426 turns)</title></rect>
+<rect x="586.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#f0deb9"><title>2026-12-04: Claude Opus 5.5 (940.0K tokens, 9 turns)</title></rect>
+<rect x="586.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#f0deb9"><title>2026-12-05: Claude Opus 5.5 (499.1K tokens, 5 turns)</title></rect>
+<rect x="612.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#f0deb9"><title>2026-12-06: Claude Opus 5.5 (395.6K tokens, 4 turns)</title></rect>
+<rect x="612.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#d7a640"><title>2026-12-07: Claude Opus 5.5 (166.2M tokens, 724 turns)</title></rect>
+<rect x="612.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#e3c27c"><title>2026-12-08: Claude Opus 5.5 (9.7M tokens, 57 turns)</title></rect>
+<rect x="612.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#d7a640"><title>2026-12-09: Claude Opus 5.5 (106.2M tokens, 515 turns)</title></rect>
+<rect x="612.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#e3c27c"><title>2026-12-10: Claude Opus 5.5 (14.7M tokens, 67 turns)</title></rect>
+<rect x="612.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#e3c27c"><title>2026-12-11: Claude Opus 5.5 (25.1M tokens, 141 turns)</title></rect>
+<rect x="612.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#f0deb9"><title>2026-12-12: Claude Opus 5.5 (500.6K tokens, 5 turns)</title></rect>
+<rect x="638.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#f0deb9"><title>2026-12-13: Claude Opus 5.5 (392.9K tokens, 4 turns)</title></rect>
+<rect x="638.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#f0deb9"><title>2026-12-14: Claude Opus 5.5 (393.8K tokens, 4 turns)</title></rect>
+<rect x="638.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#f0deb9"><title>2026-12-15: Claude Opus 5.5 (391.2K tokens, 4 turns)</title></rect>
+<rect x="638.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#f0deb9"><title>2026-12-16: Claude Opus 5.5 (396.4K tokens, 4 turns)</title></rect>
+<rect x="638.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#bb99f6"><title>2026-12-17: Claude Fable (6.5M tokens, 45 turns)</title></rect>
+<rect x="638.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#dac8fa"><title>2026-12-18: Claude Fable (623.1K tokens, 6 turns)</title></rect>
+<rect x="638.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#dac8fa"><title>2026-12-19: Claude Fable (521.6K tokens, 5 turns)</title></rect>
+<rect x="664.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#dac8fa"><title>2026-12-20: Claude Fable (535.1K tokens, 5 turns)</title></rect>
+<rect x="664.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#b8ddef"><title>2026-12-21: Gemini Neon (1.3M tokens, 19 turns)</title></rect>
+<rect x="664.0" y="168.0" width="22.0" height="22.0" rx="4" fill="#dac8fa"><title>2026-12-22: Claude Fable (440.7K tokens, 4 turns)</title></rect>
+<rect x="664.0" y="194.0" width="22.0" height="22.0" rx="4" fill="#7bbfe2"><title>2026-12-23: Gemini Neon (11.5M tokens, 82 turns)</title></rect>
+<rect x="664.0" y="220.0" width="22.0" height="22.0" rx="4" fill="#dac8fa"><title>2026-12-24: Claude Fable (510.2K tokens, 5 turns)</title></rect>
+<rect x="664.0" y="246.0" width="22.0" height="22.0" rx="4" fill="#ea580c"><title>2026-12-25: Claude Opus 5.6 (2.36B tokens, 10,800 turns)</title></rect>
+<rect x="664.0" y="272.0" width="22.0" height="22.0" rx="4" fill="#f4a881"><title>2026-12-26: Claude Opus 5.6 (75.3M tokens, 356 turns)</title></rect>
+<rect x="690.0" y="116.0" width="22.0" height="22.0" rx="4" fill="#f4a881"><title>2026-12-27: Claude Opus 5.6 (28.5M tokens, 145 turns)</title></rect>
+<rect x="690.0" y="142.0" width="22.0" height="22.0" rx="4" fill="#5988f0"><title>2026-12-28: Gemini Carbon (279.9M tokens, 1,415 turns)</title></rect>
+<text x="40.0" y="310.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#6e7781">Updated 2026-12-28</text>
+<text x="619.0" y="310.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" fill="#6e7781">Less</text>
+<rect x="623.0" y="302.0" width="9" height="9" rx="2" fill="#ebedf0" />
+<rect x="635.0" y="302.0" width="9" height="9" rx="2" fill="#cfd6df" />
+<rect x="647.0" y="302.0" width="9" height="9" rx="2" fill="#9ba7b8" />
+<rect x="659.0" y="302.0" width="9" height="9" rx="2" fill="#657489" />
+<rect x="671.0" y="302.0" width="9" height="9" rx="2" fill="#2f3a4a" />
+<text x="684.0" y="310.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" fill="#6e7781">More</text>
+<rect x="0" y="324" width="724" height="6" rx="3" fill="#ebedf0" />
 <g clip-path="url(#share-bar-clip)">
-<rect x="2.00" y="348" width="619.76" height="8" fill="#ca8a04"><title>Claude Opus 5.5: 29.3B (86.4%)</title></rect>
-<rect x="621.26" y="348" width="51.35" height="8" fill="#ea580c"><title>Claude Opus 5.6: 2.41B (7.1%)</title></rect>
-<rect x="672.11" y="348" width="21.70" height="8" fill="#db2777"><title>Claude Sonnet: 1.00B (3.0%)</title></rect>
-<rect x="693.31" y="348" width="12.60" height="8" fill="#7c3aed"><title>Claude Fable: 573.1M (1.7%)</title></rect>
-<rect x="705.41" y="348" width="6.57" height="8" fill="#e11d48"><title>Claude Opus 5: 287.6M (0.8%)</title></rect>
-<rect x="711.49" y="348" width="4.78" height="8" fill="#2563eb"><title>Gemini Carbon: 202.6M (0.6%)</title></rect>
-<rect x="715.77" y="348" width="3.49" height="8" fill="#0284c7"><title>Gemini Neon: 103.1M (0.3%)</title></rect>
-<rect x="718.75" y="348" width="3.49" height="8" fill="#4f46e5"><title>DeepSeek: 31.2M (&lt;0.1%)</title></rect>
-<rect x="721.74" y="348" width="0.75" height="8" fill="#0d9488"><title>Claude Haiku: 11.7M (&lt;0.1%)</title></rect>
-<rect x="721.99" y="348" width="0.51" height="8" fill="#059669"><title>GPT / Codex: 319.5K (&lt;0.1%)</title></rect>
-<rect x="721.99" y="348" width="0.50" height="8" fill="#db2777"><title>Big Pickle: 178.3K (&lt;0.1%)</title></rect>
-<rect x="722.00" y="348" width="0.50" height="8" fill="#ea580c"><title>Hy4: 97.5K (&lt;0.1%)</title></rect>
+<rect x="0.00" y="324" width="623.17" height="6" fill="#ca8a04"><title>Claude Opus 5.5: 29.3B (86.4%)</title></rect>
+<rect x="622.67" y="324" width="51.63" height="6" fill="#ea580c"><title>Claude Opus 5.6: 2.41B (7.1%)</title></rect>
+<rect x="673.80" y="324" width="21.82" height="6" fill="#db2777"><title>Claude Sonnet: 1.00B (3.0%)</title></rect>
+<rect x="695.12" y="324" width="12.67" height="6" fill="#7c3aed"><title>Claude Fable: 573.1M (1.7%)</title></rect>
+<rect x="707.29" y="324" width="6.61" height="6" fill="#e11d48"><title>Claude Opus 5: 287.6M (0.8%)</title></rect>
+<rect x="713.40" y="324" width="4.86" height="6" fill="#2563eb"><title>Gemini Carbon: 205.5M (0.6%)</title></rect>
+<rect x="717.76" y="324" width="3.49" height="6" fill="#0284c7"><title>Gemini Neon: 104.3M (0.3%)</title></rect>
+<rect x="720.75" y="324" width="3.49" height="6" fill="#4f46e5"><title>DeepSeek: 31.2M (&lt;0.1%)</title></rect>
+<rect x="723.74" y="324" width="0.75" height="6" fill="#0d9488"><title>Claude Haiku: 11.7M (&lt;0.1%)</title></rect>
+<rect x="723.99" y="324" width="0.51" height="6" fill="#059669"><title>GPT / Codex: 319.5K (&lt;0.1%)</title></rect>
+<rect x="723.99" y="324" width="0.50" height="6" fill="#db2777"><title>Big Pickle: 178.3K (&lt;0.1%)</title></rect>
+<rect x="724.00" y="324" width="0.50" height="6" fill="#ea580c"><title>Hy4: 97.5K (&lt;0.1%)</title></rect>
 </g>
-<circle cx="7.0" cy="370.5" r="4" fill="#ca8a04" />
-<text x="17.0" y="374.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Claude Opus 5.5</text>
-<text x="264.0" y="374.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">29.3B</text>
-<text x="318.0" y="374.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">86.4%</text>
-<text x="352.0" y="374.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">71d</text>
-<circle cx="377.0" cy="370.5" r="4" fill="#ea580c" />
-<text x="387.0" y="374.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Claude Opus 5.6</text>
-<text x="634.0" y="374.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">2.41B</text>
-<text x="688.0" y="374.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">7.1%</text>
-<text x="722.0" y="374.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">3d</text>
-<circle cx="7.0" cy="392.5" r="4" fill="#db2777" />
-<text x="17.0" y="396.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Claude Sonnet</text>
-<text x="264.0" y="396.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">1.00B</text>
-<text x="318.0" y="396.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">3.0%</text>
-<text x="352.0" y="396.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">1d</text>
-<circle cx="377.0" cy="392.5" r="4" fill="#7c3aed" />
-<text x="387.0" y="396.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Claude Fable</text>
-<text x="634.0" y="396.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">573.1M</text>
-<text x="688.0" y="396.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">1.7%</text>
-<text x="722.0" y="396.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">8d</text>
-<circle cx="7.0" cy="414.5" r="4" fill="#e11d48" />
-<text x="17.0" y="418.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Claude Opus 5</text>
-<text x="264.0" y="418.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">287.6M</text>
-<text x="318.0" y="418.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">0.8%</text>
-<text x="352.0" y="418.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">10d</text>
-<circle cx="377.0" cy="414.5" r="4" fill="#2563eb" />
-<text x="387.0" y="418.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Gemini Carbon</text>
-<text x="634.0" y="418.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">202.6M</text>
-<text x="688.0" y="418.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">0.6%</text>
-<text x="722.0" y="418.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">1d</text>
-<circle cx="7.0" cy="436.5" r="4" fill="#0284c7" />
-<text x="17.0" y="440.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Gemini Neon</text>
-<text x="264.0" y="440.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">103.1M</text>
-<text x="318.0" y="440.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">0.3%</text>
-<text x="352.0" y="440.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">2d</text>
-<circle cx="377.0" cy="436.5" r="4" fill="#4f46e5" />
-<text x="387.0" y="440.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">DeepSeek</text>
-<text x="634.0" y="440.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">31.2M</text>
-<text x="688.0" y="440.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">&lt;0.1%</text>
-<text x="722.0" y="440.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">—</text>
-<circle cx="7.0" cy="458.5" r="4" fill="#0d9488" />
-<text x="17.0" y="462.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Claude Haiku</text>
-<text x="264.0" y="462.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">11.7M</text>
-<text x="318.0" y="462.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">&lt;0.1%</text>
-<text x="352.0" y="462.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">—</text>
-<circle cx="377.0" cy="458.5" r="4" fill="#059669" />
-<text x="387.0" y="462.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">GPT / Codex</text>
-<text x="634.0" y="462.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">319.5K</text>
-<text x="688.0" y="462.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">&lt;0.1%</text>
-<text x="722.0" y="462.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">—</text>
-<circle cx="7.0" cy="480.5" r="4" fill="#db2777" />
-<text x="17.0" y="484.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Big Pickle</text>
-<text x="264.0" y="484.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">178.3K</text>
-<text x="318.0" y="484.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">&lt;0.1%</text>
-<text x="352.0" y="484.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">—</text>
-<circle cx="377.0" cy="480.5" r="4" fill="#ea580c" />
-<text x="387.0" y="484.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Hy4</text>
-<text x="634.0" y="484.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">97.5K</text>
-<text x="688.0" y="484.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">&lt;0.1%</text>
-<text x="722.0" y="484.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">—</text>
+<rect x="0.0" y="342.0" width="9" height="9" rx="2.5" fill="#ca8a04" />
+<text x="15.0" y="350.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Claude Opus 5.5</text>
+<text x="260.0" y="350.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">29.3B</text>
+<text x="314.0" y="350.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">86.4%</text>
+<text x="348.0" y="350.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">71d</text>
+<rect x="376.0" y="342.0" width="9" height="9" rx="2.5" fill="#ea580c" />
+<text x="391.0" y="350.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Claude Opus 5.6</text>
+<text x="636.0" y="350.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">2.41B</text>
+<text x="690.0" y="350.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">7.1%</text>
+<text x="724.0" y="350.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">3d</text>
+<rect x="0.0" y="364.0" width="9" height="9" rx="2.5" fill="#db2777" />
+<text x="15.0" y="372.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Claude Sonnet</text>
+<text x="260.0" y="372.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">1.00B</text>
+<text x="314.0" y="372.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">3.0%</text>
+<text x="348.0" y="372.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">1d</text>
+<rect x="376.0" y="364.0" width="9" height="9" rx="2.5" fill="#7c3aed" />
+<text x="391.0" y="372.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Claude Fable</text>
+<text x="636.0" y="372.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">573.1M</text>
+<text x="690.0" y="372.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">1.7%</text>
+<text x="724.0" y="372.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">8d</text>
+<rect x="0.0" y="386.0" width="9" height="9" rx="2.5" fill="#e11d48" />
+<text x="15.0" y="394.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Claude Opus 5</text>
+<text x="260.0" y="394.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">287.6M</text>
+<text x="314.0" y="394.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">0.8%</text>
+<text x="348.0" y="394.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">10d</text>
+<rect x="376.0" y="386.0" width="9" height="9" rx="2.5" fill="#2563eb" />
+<text x="391.0" y="394.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Gemini Carbon</text>
+<text x="636.0" y="394.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">205.5M</text>
+<text x="690.0" y="394.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">0.6%</text>
+<text x="724.0" y="394.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">1d</text>
+<rect x="0.0" y="408.0" width="9" height="9" rx="2.5" fill="#0284c7" />
+<text x="15.0" y="416.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Gemini Neon</text>
+<text x="260.0" y="416.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">104.3M</text>
+<text x="314.0" y="416.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">0.3%</text>
+<text x="348.0" y="416.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">2d</text>
+<rect x="376.0" y="408.0" width="9" height="9" rx="2.5" fill="#4f46e5" />
+<text x="391.0" y="416.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">DeepSeek</text>
+<text x="636.0" y="416.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">31.2M</text>
+<text x="690.0" y="416.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">&lt;0.1%</text>
+<text x="724.0" y="416.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">—</text>
+<rect x="0.0" y="430.0" width="9" height="9" rx="2.5" fill="#0d9488" />
+<text x="15.0" y="438.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Claude Haiku</text>
+<text x="260.0" y="438.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">11.7M</text>
+<text x="314.0" y="438.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">&lt;0.1%</text>
+<text x="348.0" y="438.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">—</text>
+<rect x="376.0" y="430.0" width="9" height="9" rx="2.5" fill="#059669" />
+<text x="391.0" y="438.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">GPT / Codex</text>
+<text x="636.0" y="438.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">319.5K</text>
+<text x="690.0" y="438.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">&lt;0.1%</text>
+<text x="724.0" y="438.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">—</text>
+<rect x="0.0" y="452.0" width="9" height="9" rx="2.5" fill="#db2777" />
+<text x="15.0" y="460.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Big Pickle</text>
+<text x="260.0" y="460.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">178.3K</text>
+<text x="314.0" y="460.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">&lt;0.1%</text>
+<text x="348.0" y="460.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">—</text>
+<rect x="376.0" y="452.0" width="9" height="9" rx="2.5" fill="#ea580c" />
+<text x="391.0" y="460.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Hy4</text>
+<text x="636.0" y="460.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">97.5K</text>
+<text x="690.0" y="460.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">&lt;0.1%</text>
+<text x="724.0" y="460.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">—</text>
 </svg>

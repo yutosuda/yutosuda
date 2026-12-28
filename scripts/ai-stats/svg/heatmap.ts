@@ -14,48 +14,36 @@ import {
 export type ThemeMode = "dark" | "light";
 
 interface ThemePalette {
-  bg: string;
-  border: string;
-  panelBg: string;
-  panelBorder: string;
+  canvasBg: string;
   textPrimary: string;
   textSecondary: string;
   textMuted: string;
   emptyCell: string;
   emptyCellStroke: string;
-  cellStrokeOpacity: number;
   legendNeutral: [string, string, string, string, string];
   divider: string;
 }
 
 const THEMES: Record<ThemeMode, ThemePalette> = {
   dark: {
-    bg: "#0d1117",
-    border: "#30363d",
-    panelBg: "#161b22",
-    panelBorder: "#262c36",
+    canvasBg: "#0d1117",
     textPrimary: "#e6edf3",
     textSecondary: "#9198a1",
     textMuted: "#6e7681",
-    emptyCell: "#1c2128",
-    emptyCellStroke: "#2b313a",
-    cellStrokeOpacity: 0.14,
-    legendNeutral: ["#1c2128", "#3a4350", "#586578", "#8b98aa", "#cdd6e2"],
+    emptyCell: "#161b22",
+    emptyCellStroke: "#262c36",
+    legendNeutral: ["#161b22", "#3a4350", "#586578", "#8b98aa", "#cdd6e2"],
     divider: "#21262d",
   },
   light: {
-    bg: "#ffffff",
-    border: "#d0d7de",
-    panelBg: "#f6f8fa",
-    panelBorder: "#e1e7ed",
+    canvasBg: "#ffffff",
     textPrimary: "#1f2328",
     textSecondary: "#57606a",
     textMuted: "#6e7781",
     emptyCell: "#ebedf0",
     emptyCellStroke: "#dce0e5",
-    cellStrokeOpacity: 0.12,
     legendNeutral: ["#ebedf0", "#cfd6df", "#9ba7b8", "#657489", "#2f3a4a"],
-    divider: "#e6ebf1",
+    divider: "#d8dee4",
   },
 };
 
@@ -85,90 +73,86 @@ function cellColor(
       ? "#94a3b8"
       : "#64748b";
   const alpha = LEVEL_ALPHAS[theme][day.level - 1];
-  const blendBase = theme === "dark" ? "#161b22" : "#ffffff";
-  return blendHex(blendBase, baseColor, alpha);
+  return blendHex(palette.canvasBg, baseColor, alpha);
 }
 
 export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): string {
   const palette = THEMES[theme];
   const W = 724;
-  const padX = 2;
-  const innerW = W - padX * 2; // 720
+  const padX = 0;
+  const innerW = W - padX * 2;
 
-  // Header
-  const headerY = 4;
   const rangeLabel = `${formatMonthYear(stats.startDay)} – ${formatMonthYear(stats.endDay)}`;
 
-  // KPI strip
-  const kpiY = 34;
-  const kpiH = 62;
-  const kpiGap = 10;
+  // Borderless KPI row (matching clean editorial layout)
+  const kpiLabelY = 14;
+  const kpiValY = 44;
+  const kpiSubY = 61;
 
   const topGroup = stats.groups[0];
   const kpiItems: Array<{ label: string; value: string; sub: string; accent?: string }> = [
     {
-      label: "TOTAL TOKENS",
+      label: "TOKENS",
       value: formatCompactNumber(stats.totalTokens),
       sub: `${formatCompactNumber(stats.totalTurns)} turns`,
-    },
-    {
-      label: "ACTIVE DAYS",
-      value: `${stats.activeDays} days`,
-      sub:
-        stats.firstDataDay && stats.lastDataDay
-          ? `${formatShortDate(stats.firstDataDay)} – ${formatShortDate(stats.lastDataDay)}`
-          : "No activity yet",
-    },
-    {
-      label: "MODELS USED",
-      value: `${stats.modelsUsed}`,
-      sub: topGroup
-        ? stats.showCost
-          ? `${topGroup.label} (${formatPercent(topGroup.share)})`
-          : `Top: ${topGroup.label} (${formatPercent(topGroup.share)})`
-        : "No models",
-      accent: topGroup ? (theme === "dark" ? topGroup.colorDark : topGroup.colorLight) : undefined,
     },
   ];
 
   if (stats.showCost) {
     kpiItems.push({
-      label: "EST. API VALUE",
+      label: "COST",
       value: formatCurrency(stats.estimatedCostUsd),
-      sub: "List-price estimate",
+      sub: "Est. API value",
     });
   }
 
-  const kpiCardW = (innerW - kpiGap * (kpiItems.length - 1)) / kpiItems.length;
+  kpiItems.push(
+    {
+      label: "MODELS",
+      value: `${stats.modelsUsed}`,
+      sub: topGroup
+        ? `${topGroup.label} (${formatPercent(topGroup.share)})`
+        : "No models",
+      accent: topGroup ? (theme === "dark" ? topGroup.colorDark : topGroup.colorLight) : undefined,
+    },
+    {
+      label: "ACTIVE DAYS",
+      value: `${stats.activeDays}`,
+      sub:
+        stats.firstDataDay && stats.lastDataDay
+          ? `${formatShortDate(stats.firstDataDay)} – ${formatShortDate(stats.lastDataDay)}`
+          : "No activity yet",
+    },
+  );
 
-  // Heatmap panel geometry
-  const calPanelY = kpiY + kpiH + 14;
-  const calPadX = 14;
-  const calPadTop = 14;
+  const kpiColW = innerW / kpiItems.length;
+
+  // Section caption above heatmap
+  const captionY = 88;
+
+  // Borderless heatmap geometry spanning full width
   const dayLabelW = 28;
   const monthLabelH = 16;
   const weeks = stats.weeksCount;
 
-  const availGridW = innerW - calPadX * 2 - dayLabelW; // 628
+  const availGridW = innerW - dayLabelW;
   const gap = weeks <= 30 ? 4 : weeks <= 40 ? 3 : 2.5;
   const rawCell = (availGridW - gap * (weeks - 1)) / weeks;
-  const cell = Math.min(20, Math.floor(rawCell * 10) / 10);
-  const cellRx = cell >= 16 ? 4 : cell >= 12 ? 3 : 2;
+  const cell = Math.min(22, Math.floor(rawCell * 10) / 10);
+  const cellRx = cell >= 18 ? 4 : cell >= 12 ? 3 : 2;
   const gridW = weeks * cell + (weeks - 1) * gap;
   const gridH = 7 * cell + 6 * gap;
 
-  // Center the grid horizontally inside the remaining space
-  const gridStartX = padX + calPadX + dayLabelW + Math.max(0, (availGridW - gridW) / 2);
-  const gridStartY = calPanelY + calPadTop + monthLabelH;
+  const gridStartX = padX + dayLabelW + Math.max(0, (availGridW - gridW) / 2);
+  const gridStartY = captionY + 12 + monthLabelH;
   const calFooterY = gridStartY + gridH + 16;
-  const calPanelH = calFooterY + 12 - calPanelY;
 
-  // Legend section
-  const shareBarY = calPanelY + calPanelH + 16;
-  const shareBarH = 8;
-  const legendStartY = shareBarY + shareBarH + 18;
+  // Share bar + 2-column legend
+  const shareBarY = calFooterY + 14;
+  const shareBarH = 6;
+  const legendStartY = shareBarY + shareBarH + 20;
   const legendCols = 2;
-  const legendColGap = 20;
+  const legendColGap = 28;
   const legendColW = (innerW - legendColGap) / legendCols;
   const legendRowH = 22;
   const maxLegendItems = 12;
@@ -204,7 +188,7 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
           })(),
         ];
   const legendRows = Math.ceil(displayGroups.length / legendCols);
-  const totalH = Math.ceil(legendStartY + Math.max(1, legendRows) * legendRowH + 4);
+  const totalH = Math.ceil(legendStartY + Math.max(1, legendRows) * legendRowH + 2);
 
   const parts: string[] = [];
   parts.push(
@@ -212,55 +196,36 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
   );
   parts.push(`<defs>
   <clipPath id="share-bar-clip">
-    <rect x="${padX}" y="${shareBarY}" width="${innerW}" height="${shareBarH}" rx="4" />
+    <rect x="${padX}" y="${shareBarY}" width="${innerW}" height="${shareBarH}" rx="3" />
   </clipPath>
 </defs>`);
 
-  // Header
-  const headerDotColors = stats.groups
-    .slice(0, 3)
-    .map((g) => (theme === "dark" ? g.colorDark : g.colorLight));
-  let titleX = padX;
-  if (headerDotColors.length > 0) {
-    headerDotColors.forEach((c, idx) => {
-      parts.push(`<circle cx="${padX + 4 + idx * 9}" cy="${headerY + 10}" r="3.5" fill="${c}" />`);
-    });
-    titleX = padX + headerDotColors.length * 9 + 6;
-  }
-
-  parts.push(
-    `<text x="${titleX}" y="${headerY + 14}" font-family="${FONT_SANS}" font-size="12.5" font-weight="700" letter-spacing="0.06em" fill="${palette.textPrimary}">AI MODEL ACTIVITY</text>`,
-  );
-  parts.push(
-    `<text x="${W - padX}" y="${headerY + 14}" text-anchor="end" font-family="${FONT_MONO}" font-size="10.5" fill="${palette.textMuted}">${escapeXml(rangeLabel)} · Updated ${escapeXml(stats.today)}</text>`,
-  );
-
-  // KPI cards
+  // Borderless KPI strip
   kpiItems.forEach((item, i) => {
-    const x = padX + i * (kpiCardW + kpiGap);
+    const x = padX + i * kpiColW;
     parts.push(
-      `<rect x="${x.toFixed(1)}" y="${kpiY}" width="${kpiCardW.toFixed(1)}" height="${kpiH}" rx="8" fill="${palette.panelBg}" stroke="${palette.panelBorder}" />`,
+      `<text x="${x.toFixed(1)}" y="${kpiLabelY}" font-family="${FONT_SANS}" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="${palette.textMuted}">${escapeXml(item.label)}</text>`,
     );
     parts.push(
-      `<text x="${(x + 12).toFixed(1)}" y="${kpiY + 17}" font-family="${FONT_SANS}" font-size="9.5" font-weight="600" letter-spacing="0.06em" fill="${palette.textMuted}">${escapeXml(item.label)}</text>`,
+      `<text x="${x.toFixed(1)}" y="${kpiValY}" font-family="${FONT_SANS}" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="${palette.textPrimary}">${escapeXml(item.value)}</text>`,
     );
-    parts.push(
-      `<text x="${(x + 12).toFixed(1)}" y="${kpiY + 40}" font-family="${FONT_MONO}" font-size="19" font-weight="700" fill="${palette.textPrimary}">${escapeXml(item.value)}</text>`,
-    );
-    const subX = item.accent ? x + 22 : x + 12;
+    const subX = item.accent ? x + 10 : x;
     if (item.accent) {
       parts.push(
-        `<circle cx="${(x + 15).toFixed(1)}" cy="${kpiY + 51.5}" r="3" fill="${item.accent}" />`,
+        `<circle cx="${(x + 3.5).toFixed(1)}" cy="${kpiSubY - 3.5}" r="3" fill="${item.accent}" />`,
       );
     }
     parts.push(
-      `<text x="${subX.toFixed(1)}" y="${kpiY + 55}" font-family="${FONT_SANS}" font-size="10" fill="${palette.textSecondary}">${escapeXml(item.sub)}</text>`,
+      `<text x="${subX.toFixed(1)}" y="${kpiSubY}" font-family="${FONT_MONO}" font-size="10" fill="${palette.textSecondary}">${escapeXml(item.sub)}</text>`,
     );
   });
 
-  // Calendar inner panel
+  // Caption line above calendar
   parts.push(
-    `<rect x="${padX}" y="${calPanelY}" width="${innerW}" height="${calPanelH.toFixed(1)}" rx="8" fill="${palette.panelBg}" stroke="${palette.panelBorder}" />`,
+    `<text x="${padX}" y="${captionY}" font-family="${FONT_MONO}" font-size="9.5" letter-spacing="0.08em" fill="${palette.textMuted}">HUE = TOP MODEL · SHADE = DAILY TOKENS</text>`,
+  );
+  parts.push(
+    `<text x="${W - padX}" y="${captionY}" text-anchor="end" font-family="${FONT_MONO}" font-size="9.5" fill="${palette.textMuted}">${escapeXml(rangeLabel)}</text>`,
   );
 
   // Weekday labels (Mon, Wed, Fri)
@@ -272,7 +237,7 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
   for (const [dow, label] of dayLabels) {
     const cy = gridStartY + dow * (cell + gap) + cell / 2 + 3.2;
     parts.push(
-      `<text x="${(gridStartX - 6).toFixed(1)}" y="${cy.toFixed(1)}" text-anchor="end" font-family="${FONT_SANS}" font-size="9.5" fill="${palette.textMuted}">${label}</text>`,
+      `<text x="${(gridStartX - 7).toFixed(1)}" y="${cy.toFixed(1)}" text-anchor="end" font-family="${FONT_SANS}" font-size="9.5" fill="${palette.textMuted}">${label}</text>`,
     );
   }
 
@@ -282,7 +247,6 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
   for (let w = 0; w < weeks; w++) {
     const idx = w * 7;
     if (idx >= stats.days.length) break;
-    // Prefer the month of the first day of the week, or the 1st of month if it falls in this week
     let labelDay = stats.days[idx].day;
     for (let d = 0; d < 7 && idx + d < stats.days.length; d++) {
       if (stats.days[idx + d].day.endsWith("-01")) {
@@ -313,7 +277,9 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
     const fill = cellColor(d, stats, theme, palette);
     const stroke = d.level === 0 ? palette.emptyCellStroke : "none";
 
-    const topLabel = d.topGroupId ? (stats.groupMap[d.topGroupId]?.label ?? d.topGroupId) : "No activity";
+    const topLabel = d.topGroupId
+      ? (stats.groupMap[d.topGroupId]?.label ?? d.topGroupId)
+      : "No activity";
     const title =
       d.totalTokens > 0
         ? `${d.day}: ${topLabel} (${formatCompactNumber(d.totalTokens)} tokens, ${d.turns.toLocaleString("en-US")} turns)`
@@ -326,17 +292,17 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
     );
   }
 
-  // Calendar footer: explanation + Less/More intensity key
+  // Calendar footer: Updated date + Less/More intensity key
   parts.push(
-    `<text x="${padX + calPadX}" y="${calFooterY.toFixed(1)}" font-family="${FONT_SANS}" font-size="9.5" fill="${palette.textMuted}">Hue = top model of the day · Shade = daily token volume (log quartiles)</text>`,
+    `<text x="${gridStartX.toFixed(1)}" y="${calFooterY.toFixed(1)}" font-family="${FONT_MONO}" font-size="9.5" fill="${palette.textMuted}">Updated ${escapeXml(stats.today)}</text>`,
   );
 
   const sq = 9;
   const sqGap = 3;
   const moreTextW = 28;
   const lessTextW = 26;
-  const scaleBlockW = lessTextW + 5 * sq + 4 * sqGap + moreTextW + 8;
-  const scaleStartX = padX + innerW - calPadX - scaleBlockW;
+  const scaleBlockW = lessTextW + 5 * sq + 4 * sqGap + moreTextW + 4;
+  const scaleStartX = gridStartX + gridW - scaleBlockW;
   parts.push(
     `<text x="${(scaleStartX + lessTextW - 4).toFixed(1)}" y="${calFooterY.toFixed(1)}" text-anchor="end" font-family="${FONT_SANS}" font-size="9.5" fill="${palette.textMuted}">Less</text>`,
   );
@@ -352,12 +318,13 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
 
   // Stacked share bar
   parts.push(
-    `<rect x="${padX}" y="${shareBarY}" width="${innerW}" height="${shareBarH}" rx="4" fill="${palette.emptyCell}" />`,
+    `<rect x="${padX}" y="${shareBarY}" width="${innerW}" height="${shareBarH}" rx="3" fill="${palette.emptyCell}" />`,
   );
   if (stats.totalTokens > 0 && displayGroups.length > 0) {
-    // Allocate bar widths with minimum visual sliver for small non-zero models
     const minSliver = 3;
-    const rawWidths = displayGroups.map((g) => Math.max(g.share * innerW, g.share > 0.0005 ? minSliver : 0));
+    const rawWidths = displayGroups.map((g) =>
+      Math.max(g.share * innerW, g.share > 0.0005 ? minSliver : 0),
+    );
     const sumRaw = rawWidths.reduce((a, b) => a + b, 0);
     const scale = sumRaw > 0 ? innerW / sumRaw : 1;
 
@@ -384,7 +351,9 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
     const y = legendStartY + row * legendRowH;
     const color = theme === "dark" ? g.colorDark : g.colorLight;
 
-    parts.push(`<circle cx="${(x + 5).toFixed(1)}" cy="${(y - 3.5).toFixed(1)}" r="4" fill="${color}" />`);
+    parts.push(
+      `<rect x="${x.toFixed(1)}" y="${(y - 8).toFixed(1)}" width="9" height="9" rx="2.5" fill="${color}" />`,
+    );
     parts.push(
       `<text x="${(x + 15).toFixed(1)}" y="${y.toFixed(1)}" font-family="${FONT_SANS}" font-size="11" font-weight="500" fill="${palette.textPrimary}">${escapeXml(g.label)}</text>`,
     );
