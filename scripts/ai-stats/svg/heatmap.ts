@@ -339,8 +339,9 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
       const w = rawWidths[idx] * scale;
       if (w <= 0) return;
       const color = theme === "dark" ? g.colorDark : g.colorLight;
+      const barTitle = `${g.label}: ${formatCompactNumber(g.tokens.total)} (${formatPercent(g.share)})`;
       parts.push(
-        `<rect x="${cursorX.toFixed(2)}" y="${shareBarY}" width="${(w + 0.5).toFixed(2)}" height="${shareBarH}" fill="${color}"><title>${escapeXml(g.label)}: ${formatCompactNumber(g.tokens.total)} (${formatPercent(g.share)})</title></rect>`,
+        `<rect x="${cursorX.toFixed(2)}" y="${shareBarY}" width="${(w + 0.5).toFixed(2)}" height="${shareBarH}" fill="${color}"><title>${escapeXml(barTitle)}</title></rect>`,
       );
       cursorX += w;
     });
