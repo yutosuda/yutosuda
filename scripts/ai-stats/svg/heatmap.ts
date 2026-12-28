@@ -5,7 +5,6 @@ import {
   escapeXml,
   formatCompactNumber,
   formatCurrency,
-  formatMonthYear,
   formatPercent,
   formatShortDate,
   monthShort,
@@ -82,8 +81,6 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
   const padX = 0;
   const innerW = W - padX * 2;
 
-  const rangeLabel = `${formatMonthYear(stats.startDay)} – ${formatMonthYear(stats.endDay)}`;
-
   // Borderless KPI row (matching clean editorial layout)
   const kpiLabelY = 14;
   const kpiValY = 44;
@@ -127,24 +124,20 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
 
   const kpiColW = innerW / kpiItems.length;
 
-  // Section caption above heatmap
-  const captionY = 88;
-
-  // Borderless heatmap geometry spanning full width
-  const dayLabelW = 28;
+  // Borderless heatmap geometry spanning full width (no caption, no weekday column)
   const monthLabelH = 16;
   const weeks = stats.weeksCount;
 
-  const availGridW = innerW - dayLabelW;
+  const availGridW = innerW;
   const gap = weeks <= 30 ? 4 : weeks <= 40 ? 3 : 2.5;
   const rawCell = (availGridW - gap * (weeks - 1)) / weeks;
-  const cell = Math.min(22, Math.floor(rawCell * 10) / 10);
+  const cell = Math.min(24, Math.floor(rawCell * 10) / 10);
   const cellRx = cell >= 18 ? 4 : cell >= 12 ? 3 : 2;
   const gridW = weeks * cell + (weeks - 1) * gap;
   const gridH = 7 * cell + 6 * gap;
 
-  const gridStartX = padX + dayLabelW + Math.max(0, (availGridW - gridW) / 2);
-  const gridStartY = captionY + 12 + monthLabelH;
+  const gridStartX = padX + Math.max(0, (availGridW - gridW) / 2);
+  const gridStartY = kpiSubY + 20 + monthLabelH;
   const calFooterY = gridStartY + gridH + 16;
 
   // Share bar + 2-column legend
@@ -220,27 +213,6 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
     );
   });
 
-  // Caption line above calendar
-  parts.push(
-    `<text x="${padX}" y="${captionY}" font-family="${FONT_MONO}" font-size="9.5" letter-spacing="0.08em" fill="${palette.textMuted}">HUE = TOP MODEL · SHADE = DAILY TOKENS</text>`,
-  );
-  parts.push(
-    `<text x="${W - padX}" y="${captionY}" text-anchor="end" font-family="${FONT_MONO}" font-size="9.5" fill="${palette.textMuted}">${escapeXml(rangeLabel)}</text>`,
-  );
-
-  // Weekday labels (Mon, Wed, Fri)
-  const dayLabels: Array<[number, string]> = [
-    [1, "Mon"],
-    [3, "Wed"],
-    [5, "Fri"],
-  ];
-  for (const [dow, label] of dayLabels) {
-    const cy = gridStartY + dow * (cell + gap) + cell / 2 + 3.2;
-    parts.push(
-      `<text x="${(gridStartX - 7).toFixed(1)}" y="${cy.toFixed(1)}" text-anchor="end" font-family="${FONT_SANS}" font-size="9.5" fill="${palette.textMuted}">${label}</text>`,
-    );
-  }
-
   // Month labels
   let lastMonth = "";
   let lastMonthX = -999;
@@ -292,11 +264,7 @@ export function renderHeatmapSvg(stats: AggregatedStats, theme: ThemeMode): stri
     );
   }
 
-  // Calendar footer: Updated date + Less/More intensity key
-  parts.push(
-    `<text x="${gridStartX.toFixed(1)}" y="${calFooterY.toFixed(1)}" font-family="${FONT_MONO}" font-size="9.5" fill="${palette.textMuted}">Updated ${escapeXml(stats.today)}</text>`,
-  );
-
+  // Calendar footer: Less/More intensity key
   const sq = 9;
   const sqGap = 3;
   const moreTextW = 28;
