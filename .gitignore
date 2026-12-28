@@ -141,3 +141,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local SVG preview
+scripts/ai-stats/preview.html
+

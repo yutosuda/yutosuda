@@ -1,0 +1,11 @@
+{
+  "name": "github-profile-ai-stats",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node generate.ts",
+    "preview": "node generate.ts --preview",
+    "sync": "bash sync.sh",
+    "sync:dry": "bash sync.sh --dry-run"
+  }
+}

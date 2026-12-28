@@ -1,0 +1,107 @@
+{
+  "githubUser": "yutosuda",
+  "timeZone": "Asia/Tokyo",
+  "showCost": false,
+  "calendar": {
+    "minWeeks": 26,
+    "maxWeeks": 52
+  },
+  "sources": {
+    "claudeCode": true,
+    "antigravity": true,
+    "opencode": true,
+    "codex": true
+  },
+  "modelGroups": [
+    {
+      "id": "claude-opus-5-6",
+      "label": "Claude Opus 5.6",
+      "patterns": ["^claude-opus-5-6", "^claude-opus-5\\.6"],
+      "colorDark": "#f97316",
+      "colorLight": "#ea580c"
+    },
+    {
+      "id": "claude-opus-5-5",
+      "label": "Claude Opus 5.5",
+      "patterns": ["^claude-opus-5-5", "^claude-opus-5\\.5"],
+      "colorDark": "#eab308",
+      "colorLight": "#ca8a04"
+    },
+    {
+      "id": "claude-opus-5",
+      "label": "Claude Opus 5",
+      "patterns": ["^claude-opus-5($|[^0-9])", "^claude-opus-"],
+      "colorDark": "#fb7185",
+      "colorLight": "#e11d48"
+    },
+    {
+      "id": "claude-sonnet",
+      "label": "Claude Sonnet",
+      "patterns": ["^claude-sonnet"],
+      "colorDark": "#ec4899",
+      "colorLight": "#db2777"
+    },
+    {
+      "id": "claude-fable",
+      "label": "Claude Fable",
+      "patterns": ["^claude-fable"],
+      "colorDark": "#a855f7",
+      "colorLight": "#7c3aed"
+    },
+    {
+      "id": "claude-haiku",
+      "label": "Claude Haiku",
+      "patterns": ["^claude-haiku"],
+      "colorDark": "#2dd4bf",
+      "colorLight": "#0d9488"
+    },
+    {
+      "id": "gemini-neon",
+      "label": "Gemini Neon",
+      "patterns": ["gemini.*neon"],
+      "colorDark": "#38bdf8",
+      "colorLight": "#0284c7"
+    },
+    {
+      "id": "gemini-carbon",
+      "label": "Gemini Carbon",
+      "patterns": ["gemini.*carbon"],
+      "colorDark": "#60a5fa",
+      "colorLight": "#2563eb"
+    },
+    {
+      "id": "gpt-codex",
+      "label": "GPT / Codex",
+      "patterns": ["^gpt-", "^o[134]-", "codex"],
+      "colorDark": "#34d399",
+      "colorLight": "#059669"
+    },
+    {
+      "id": "deepseek",
+      "label": "DeepSeek",
+      "patterns": ["deepseek"],
+      "colorDark": "#818cf8",
+      "colorLight": "#4f46e5"
+    },
+    {
+      "id": "other",
+      "label": "Other",
+      "patterns": [".*"],
+      "colorDark": "#94a3b8",
+      "colorLight": "#64748b"
+    }
+  ],
+  "estimatedRatesPerMillionUsd": {
+    "claude-opus-5-6": { "input": 15, "output": 75, "cacheRead": 1.5, "cacheWrite": 18.75 },
+    "claude-opus-5-5": { "input": 15, "output": 75, "cacheRead": 1.5, "cacheWrite": 18.75 },
+    "claude-opus-5": { "input": 15, "output": 75, "cacheRead": 1.5, "cacheWrite": 18.75 },
+    "claude-sonnet": { "input": 3, "output": 15, "cacheRead": 0.3, "cacheWrite": 3.75 },
+    "claude-fable": { "input": 3, "output": 15, "cacheRead": 0.3, "cacheWrite": 3.75 },
+    "claude-haiku": { "input": 0.8, "output": 4, "cacheRead": 0.08, "cacheWrite": 1.0 },
+    "gemini-neon": { "input": 1.25, "output": 10, "cacheRead": 0.31, "cacheWrite": 1.25 },
+    "gemini-carbon": { "input": 2.5, "output": 15, "cacheRead": 0.625, "cacheWrite": 2.5 },
+    "gpt-codex": { "input": 2.5, "output": 10, "cacheRead": 0.625, "cacheWrite": 2.5 },
+    "deepseek": { "input": 0.27, "output": 1.1, "cacheRead": 0.07, "cacheWrite": 0.27 },
+    "other": { "input": 1.0, "output": 4.0, "cacheRead": 0.25, "cacheWrite": 1.0 }
+  }
+}
