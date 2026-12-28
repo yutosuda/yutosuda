@@ -10,19 +10,23 @@
 <circle cx="42" cy="30" r="3.5" fill="#db2777" />
 <text x="53" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.06em" fill="#1f2328">AI MODEL ACTIVITY</text>
 <text x="704" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">Jul 2026 – Dec 2026 · Updated 2026-12-28</text>
-<rect x="20.0" y="50" width="221.3" height="62" rx="8" fill="#f6f8fa" stroke="#e1e7ed" />
+<rect x="20.0" y="50" width="163.5" height="62" rx="8" fill="#f6f8fa" stroke="#e1e7ed" />
 <text x="32.0" y="67" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.06em" fill="#6e7781">TOTAL TOKENS</text>
 <text x="32.0" y="90" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#1f2328">33.9B</text>
 <text x="32.0" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" fill="#57606a">147.3K turns</text>
-<rect x="251.3" y="50" width="221.3" height="62" rx="8" fill="#f6f8fa" stroke="#e1e7ed" />
-<text x="263.3" y="67" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.06em" fill="#6e7781">ACTIVE DAYS</text>
-<text x="263.3" y="90" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#1f2328">96 days</text>
-<text x="263.3" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" fill="#57606a">Sep 1 – Dec 28</text>
-<rect x="482.7" y="50" width="221.3" height="62" rx="8" fill="#f6f8fa" stroke="#e1e7ed" />
-<text x="494.7" y="67" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.06em" fill="#6e7781">MODELS USED</text>
-<text x="494.7" y="90" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#1f2328">12</text>
-<circle cx="497.7" cy="101.5" r="3" fill="#ca8a04" />
-<text x="504.7" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" fill="#57606a">Top: Claude Opus 5.5 (86.4%)</text>
+<rect x="193.5" y="50" width="163.5" height="62" rx="8" fill="#f6f8fa" stroke="#e1e7ed" />
+<text x="205.5" y="67" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.06em" fill="#6e7781">ACTIVE DAYS</text>
+<text x="205.5" y="90" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#1f2328">96 days</text>
+<text x="205.5" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" fill="#57606a">Sep 1 – Dec 28</text>
+<rect x="367.0" y="50" width="163.5" height="62" rx="8" fill="#f6f8fa" stroke="#e1e7ed" />
+<text x="379.0" y="67" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.06em" fill="#6e7781">MODELS USED</text>
+<text x="379.0" y="90" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#1f2328">12</text>
+<circle cx="382.0" cy="101.5" r="3" fill="#ca8a04" />
+<text x="389.0" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" fill="#57606a">Claude Opus 5.5 (86.4%)</text>
+<rect x="540.5" y="50" width="163.5" height="62" rx="8" fill="#f6f8fa" stroke="#e1e7ed" />
+<text x="552.5" y="67" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.06em" fill="#6e7781">EST. API VALUE</text>
+<text x="552.5" y="90" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#1f2328">$66,769</text>
+<text x="552.5" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" fill="#57606a">List-price estimate</text>
 <rect x="20" y="126" width="684" height="222.0" rx="8" fill="#f6f8fa" stroke="#e1e7ed" />
 <text x="60.0" y="193.2" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" fill="#6e7781">Mon</text>
 <text x="60.0" y="241.2" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" fill="#6e7781">Wed</text>
@@ -209,7 +213,7 @@
 <rect x="642.0" y="276.0" width="20.0" height="20.0" rx="4" fill="#ea580c"><title>2026-12-25: Claude Opus 5.6 (2.36B tokens, 10,800 turns)</title></rect>
 <rect x="642.0" y="300.0" width="20.0" height="20.0" rx="4" fill="#f4a881"><title>2026-12-26: Claude Opus 5.6 (75.3M tokens, 356 turns)</title></rect>
 <rect x="666.0" y="156.0" width="20.0" height="20.0" rx="4" fill="#f4a881"><title>2026-12-27: Claude Opus 5.6 (28.5M tokens, 145 turns)</title></rect>
-<rect x="666.0" y="180.0" width="20.0" height="20.0" rx="4" fill="#5988f0"><title>2026-12-28: Gemini Carbon (269.2M tokens, 1,364 turns)</title></rect>
+<rect x="666.0" y="180.0" width="20.0" height="20.0" rx="4" fill="#5988f0"><title>2026-12-28: Gemini Carbon (271.1M tokens, 1,375 turns)</title></rect>
 <text x="34" y="336.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" fill="#6e7781">Hue = top model of the day · Shade = daily token volume (log quartiles)</text>
 <text x="593.0" y="336.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" fill="#6e7781">Less</text>
 <rect x="597.0" y="328.0" width="9" height="9" rx="2" fill="#ebedf0" />
@@ -220,13 +224,13 @@
 <text x="658.0" y="336.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" fill="#6e7781">More</text>
 <rect x="20" y="364" width="684" height="8" rx="4" fill="#ebedf0" />
 <g clip-path="url(#share-bar-clip)">
-<rect x="20.00" y="364" width="588.62" height="8" fill="#ca8a04"><title>Claude Opus 5.5: 29.3B (86.4%)</title></rect>
-<rect x="608.12" y="364" width="48.79" height="8" fill="#ea580c"><title>Claude Opus 5.6: 2.41B (7.1%)</title></rect>
-<rect x="656.41" y="364" width="20.64" height="8" fill="#db2777"><title>Claude Sonnet: 1.00B (3.0%)</title></rect>
-<rect x="676.54" y="364" width="11.99" height="8" fill="#7c3aed"><title>Claude Fable: 573.1M (1.7%)</title></rect>
-<rect x="688.04" y="364" width="6.27" height="8" fill="#e11d48"><title>Claude Opus 5: 287.6M (0.8%)</title></rect>
-<rect x="693.81" y="364" width="4.48" height="8" fill="#2563eb"><title>Gemini Carbon: 198.2M (0.6%)</title></rect>
-<rect x="697.78" y="364" width="3.49" height="8" fill="#0284c7"><title>Gemini Neon: 100.8M (0.3%)</title></rect>
+<rect x="20.00" y="364" width="588.60" height="8" fill="#ca8a04"><title>Claude Opus 5.5: 29.3B (86.4%)</title></rect>
+<rect x="608.10" y="364" width="48.79" height="8" fill="#ea580c"><title>Claude Opus 5.6: 2.41B (7.1%)</title></rect>
+<rect x="656.38" y="364" width="20.64" height="8" fill="#db2777"><title>Claude Sonnet: 1.00B (3.0%)</title></rect>
+<rect x="676.52" y="364" width="11.99" height="8" fill="#7c3aed"><title>Claude Fable: 573.1M (1.7%)</title></rect>
+<rect x="688.01" y="364" width="6.27" height="8" fill="#e11d48"><title>Claude Opus 5: 287.6M (0.8%)</title></rect>
+<rect x="693.78" y="364" width="4.50" height="8" fill="#2563eb"><title>Gemini Carbon: 199.4M (0.6%)</title></rect>
+<rect x="697.78" y="364" width="3.49" height="8" fill="#0284c7"><title>Gemini Neon: 101.6M (0.3%)</title></rect>
 <rect x="700.77" y="364" width="3.49" height="8" fill="#4f46e5"><title>DeepSeek: 31.2M (&lt;0.1%)</title></rect>
 <rect x="703.75" y="364" width="0.73" height="8" fill="#0d9488"><title>Claude Haiku: 11.7M (&lt;0.1%)</title></rect>
 <rect x="703.99" y="364" width="0.51" height="8" fill="#059669"><title>GPT / Codex: 319.5K (&lt;0.1%)</title></rect>
@@ -260,12 +264,12 @@
 <text x="352.0" y="434.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">10d</text>
 <circle cx="377.0" cy="430.5" r="4" fill="#2563eb" />
 <text x="387.0" y="434.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Gemini Carbon</text>
-<text x="616.0" y="434.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">198.2M</text>
+<text x="616.0" y="434.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">199.4M</text>
 <text x="670.0" y="434.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">0.6%</text>
 <text x="704.0" y="434.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">1d</text>
 <circle cx="25.0" cy="452.5" r="4" fill="#0284c7" />
 <text x="35.0" y="456.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2328">Gemini Neon</text>
-<text x="264.0" y="456.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">100.8M</text>
+<text x="264.0" y="456.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">101.6M</text>
 <text x="318.0" y="456.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">0.3%</text>
 <text x="352.0" y="456.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">2d</text>
 <circle cx="377.0" cy="452.5" r="4" fill="#4f46e5" />

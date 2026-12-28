@@ -1,7 +1,7 @@
 {
   "githubUser": "yutosuda",
   "timeZone": "Asia/Tokyo",
-  "showCost": false,
+  "showCost": true,
   "calendar": {
     "minWeeks": 26,
     "maxWeeks": 52
