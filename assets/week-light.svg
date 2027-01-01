@@ -6,72 +6,70 @@
   </linearGradient>
 </defs>
 <text x="0.0" y="14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#6e7781">7D TOKENS</text>
-<text x="0.0" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">3.39B</text>
+<text x="0.0" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">1.28B</text>
 <text x="181.0" y="14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#6e7781">TODAY</text>
-<text x="181.0" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">153.5M</text>
+<text x="181.0" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">224.9M</text>
 <text x="362.0" y="14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#6e7781">7D COMMITS</text>
-<text x="362.0" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">403</text>
+<text x="362.0" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">97</text>
 <text x="543.0" y="14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#6e7781">TODAY</text>
 <text x="543.0" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">0</text>
 <line x1="34" y1="216.0" x2="686" y2="216.0" stroke="#e2e8f0" stroke-width="1" />
 <text x="26" y="219.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#6e7781">0</text>
 <text x="694" y="219.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#6e7781">0</text>
 <line x1="34" y1="168.7" x2="686" y2="168.7" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3" />
-<text x="26" y="171.7" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#6e7781">133</text>
-<text x="694" y="171.7" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#6e7781">1M</text>
+<text x="26" y="171.7" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#6e7781">27</text>
+<text x="694" y="171.7" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#6e7781">10M</text>
 <line x1="34" y1="121.3" x2="686" y2="121.3" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3" />
-<text x="26" y="124.3" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#6e7781">267</text>
+<text x="26" y="124.3" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#6e7781">53</text>
 <text x="694" y="124.3" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#6e7781">100M</text>
 <line x1="34" y1="74.0" x2="686" y2="74.0" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3" />
-<text x="26" y="77.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#6e7781">400</text>
-<text x="694" y="77.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#6e7781">10B</text>
-<rect x="58.6" y="107.4" width="44.0" height="108.6" rx="4" fill="#40c463" fill-opacity="0.38"><title>2026-12-25: 306 commits</title></rect>
-<rect x="151.7" y="212.1" width="44.0" height="3.9" rx="4" fill="#40c463" fill-opacity="0.38"><title>2026-12-26: 11 commits</title></rect>
-<rect x="244.9" y="214.9" width="44.0" height="1.1" rx="4" fill="#40c463" fill-opacity="0.38"><title>2026-12-27: 3 commits</title></rect>
-<rect x="338.0" y="190.8" width="44.0" height="25.2" rx="4" fill="#40c463" fill-opacity="0.38"><title>2026-12-28: 71 commits</title></rect>
-<rect x="431.1" y="211.7" width="44.0" height="4.3" rx="4" fill="#40c463" fill-opacity="0.38"><title>2026-12-29: 12 commits</title></rect>
-<path d="M 80.6 88.9 C 111.6 100.7, 142.7 116.7, 173.7 124.2 C 204.8 131.8, 235.8 134.3, 266.9 134.3 C 297.9 134.3, 329.0 106.5, 360.0 106.5 C 391.0 106.5, 422.1 110.6, 453.1 112.7 C 484.2 114.8, 515.2 119.2, 546.3 119.2 C 577.3 119.2, 608.4 117.7, 639.4 116.9 L 639.4 216.0 L 80.6 216.0 Z" fill="url(#token-area-grad-light)" />
-<path d="M 80.6 88.9 C 111.6 100.7, 142.7 116.7, 173.7 124.2 C 204.8 131.8, 235.8 134.3, 266.9 134.3 C 297.9 134.3, 329.0 106.5, 360.0 106.5 C 391.0 106.5, 422.1 110.6, 453.1 112.7 C 484.2 114.8, 515.2 119.2, 546.3 119.2 C 577.3 119.2, 608.4 117.7, 639.4 116.9" fill="none" stroke="#d97706" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<text x="80.6" y="120.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600" fill="#1a7f37">306</text>
-<circle cx="80.6" cy="88.9" r="4.2" fill="#d97706" stroke="#ffffff" stroke-width="2"><title>2026-12-25: 2.36B tokens</title></circle>
-<rect x="61.1" y="69.4" width="39.0" height="13" rx="3" fill="rgba(255, 255, 255, 0.90)" />
-<text x="80.6" y="78.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#1f2328">2.36B</text>
-<text x="80.6" y="231.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Fri</text>
-<text x="80.6" y="243.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#6e7781">12/25</text>
-<text x="173.7" y="207.1" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600" fill="#1a7f37">11</text>
-<circle cx="173.7" cy="124.2" r="4.2" fill="#d97706" stroke="#ffffff" stroke-width="2"><title>2026-12-26: 75.3M tokens</title></circle>
-<rect x="154.2" y="104.7" width="39.0" height="13" rx="3" fill="rgba(255, 255, 255, 0.90)" />
-<text x="173.7" y="114.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#1f2328">75.3M</text>
-<text x="173.7" y="231.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Sat</text>
-<text x="173.7" y="243.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#6e7781">12/26</text>
-<text x="266.9" y="209.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600" fill="#1a7f37">3</text>
-<circle cx="266.9" cy="134.3" r="4.2" fill="#d97706" stroke="#ffffff" stroke-width="2"><title>2026-12-27: 28.5M tokens</title></circle>
-<rect x="247.4" y="114.8" width="39.0" height="13" rx="3" fill="rgba(255, 255, 255, 0.90)" />
-<text x="266.9" y="124.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#1f2328">28.5M</text>
-<text x="266.9" y="231.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Sun</text>
-<text x="266.9" y="243.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#6e7781">12/27</text>
-<text x="360.0" y="203.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600" fill="#1a7f37">71</text>
-<circle cx="360.0" cy="106.5" r="4.2" fill="#d97706" stroke="#ffffff" stroke-width="2"><title>2026-12-28: 425.2M tokens</title></circle>
-<rect x="337.4" y="87.0" width="45.2" height="13" rx="3" fill="rgba(255, 255, 255, 0.90)" />
-<text x="360.0" y="96.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#1f2328">425.2M</text>
-<text x="360.0" y="231.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Mon</text>
-<text x="360.0" y="243.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#6e7781">12/28</text>
-<text x="453.1" y="206.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600" fill="#1a7f37">12</text>
-<circle cx="453.1" cy="112.7" r="4.2" fill="#d97706" stroke="#ffffff" stroke-width="2"><title>2026-12-29: 231.5M tokens</title></circle>
-<rect x="430.5" y="93.2" width="45.2" height="13" rx="3" fill="rgba(255, 255, 255, 0.90)" />
-<text x="453.1" y="102.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#1f2328">231.5M</text>
-<text x="453.1" y="231.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Tue</text>
-<text x="453.1" y="243.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#6e7781">12/29</text>
-<circle cx="546.3" cy="119.2" r="4.2" fill="#d97706" stroke="#ffffff" stroke-width="2"><title>2026-12-30: 123.3M tokens</title></circle>
-<rect x="523.7" y="99.7" width="45.2" height="13" rx="3" fill="rgba(255, 255, 255, 0.90)" />
-<text x="546.3" y="109.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#1f2328">123.3M</text>
-<text x="546.3" y="231.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Wed</text>
-<text x="546.3" y="243.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#6e7781">12/30</text>
-<circle cx="639.4" cy="116.9" r="5.2" fill="#d97706" stroke="#ffffff" stroke-width="2"><title>2026-12-31: 153.5M tokens</title></circle>
-<rect x="616.8" y="97.4" width="45.2" height="13" rx="3" fill="rgba(255, 255, 255, 0.90)" />
-<text x="639.4" y="106.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#1f2328">153.5M</text>
+<text x="26" y="77.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#6e7781">80</text>
+<text x="694" y="77.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#6e7781">1B</text>
+<rect x="58.6" y="196.5" width="44.0" height="19.5" rx="4" fill="#40c463" fill-opacity="0.38"><title>2026-12-26: 11 commits</title></rect>
+<rect x="151.7" y="210.7" width="44.0" height="5.3" rx="4" fill="#40c463" fill-opacity="0.38"><title>2026-12-27: 3 commits</title></rect>
+<rect x="244.9" y="90.0" width="44.0" height="126.0" rx="4" fill="#40c463" fill-opacity="0.38"><title>2026-12-28: 71 commits</title></rect>
+<rect x="338.0" y="194.7" width="44.0" height="21.3" rx="4" fill="#40c463" fill-opacity="0.38"><title>2026-12-29: 12 commits</title></rect>
+<path d="M 80.6 127.2 C 111.6 133.8, 142.7 147.2, 173.7 147.2 C 204.8 147.2, 235.8 91.6, 266.9 91.6 C 297.9 91.6, 329.0 99.8, 360.0 104.1 C 391.0 108.3, 422.1 117.0, 453.1 117.0 C 484.2 117.0, 515.2 112.4, 546.3 110.4 C 577.3 108.3, 608.4 106.6, 639.4 104.7 L 639.4 216.0 L 80.6 216.0 Z" fill="url(#token-area-grad-light)" />
+<path d="M 80.6 127.2 C 111.6 133.8, 142.7 147.2, 173.7 147.2 C 204.8 147.2, 235.8 91.6, 266.9 91.6 C 297.9 91.6, 329.0 99.8, 360.0 104.1 C 391.0 108.3, 422.1 117.0, 453.1 117.0 C 484.2 117.0, 515.2 112.4, 546.3 110.4 C 577.3 108.3, 608.4 106.6, 639.4 104.7" fill="none" stroke="#d97706" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
+<text x="80.6" y="191.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600" fill="#1a7f37">11</text>
+<circle cx="80.6" cy="127.2" r="4.2" fill="#d97706" stroke="#ffffff" stroke-width="2"><title>2026-12-26: 75.3M tokens</title></circle>
+<rect x="61.1" y="107.7" width="39.0" height="13" rx="3" fill="rgba(255, 255, 255, 0.90)" />
+<text x="80.6" y="117.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#1f2328">75.3M</text>
+<text x="80.6" y="231.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Sat</text>
+<text x="80.6" y="243.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#6e7781">12/26</text>
+<text x="173.7" y="205.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600" fill="#1a7f37">3</text>
+<circle cx="173.7" cy="147.2" r="4.2" fill="#d97706" stroke="#ffffff" stroke-width="2"><title>2026-12-27: 28.5M tokens</title></circle>
+<rect x="154.2" y="127.7" width="39.0" height="13" rx="3" fill="rgba(255, 255, 255, 0.90)" />
+<text x="173.7" y="137.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#1f2328">28.5M</text>
+<text x="173.7" y="231.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Sun</text>
+<text x="173.7" y="243.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#6e7781">12/27</text>
+<text x="266.9" y="112.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600" fill="#1a7f37">71</text>
+<circle cx="266.9" cy="91.6" r="4.2" fill="#d97706" stroke="#ffffff" stroke-width="2"><title>2026-12-28: 425.2M tokens</title></circle>
+<rect x="244.3" y="72.1" width="45.2" height="13" rx="3" fill="rgba(255, 255, 255, 0.90)" />
+<text x="266.9" y="81.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#1f2328">425.2M</text>
+<text x="266.9" y="231.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Mon</text>
+<text x="266.9" y="243.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#6e7781">12/28</text>
+<text x="360.0" y="207.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600" fill="#1a7f37">12</text>
+<circle cx="360.0" cy="104.1" r="4.2" fill="#d97706" stroke="#ffffff" stroke-width="2"><title>2026-12-29: 231.5M tokens</title></circle>
+<rect x="337.4" y="84.6" width="45.2" height="13" rx="3" fill="rgba(255, 255, 255, 0.90)" />
+<text x="360.0" y="94.1" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#1f2328">231.5M</text>
+<text x="360.0" y="231.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Tue</text>
+<text x="360.0" y="243.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#6e7781">12/29</text>
+<circle cx="453.1" cy="117.0" r="4.2" fill="#d97706" stroke="#ffffff" stroke-width="2"><title>2026-12-30: 123.3M tokens</title></circle>
+<rect x="430.5" y="97.5" width="45.2" height="13" rx="3" fill="rgba(255, 255, 255, 0.90)" />
+<text x="453.1" y="107.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#1f2328">123.3M</text>
+<text x="453.1" y="231.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Wed</text>
+<text x="453.1" y="243.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#6e7781">12/30</text>
+<circle cx="546.3" cy="110.4" r="4.2" fill="#d97706" stroke="#ffffff" stroke-width="2"><title>2026-12-31: 170.4M tokens</title></circle>
+<rect x="523.7" y="90.9" width="45.2" height="13" rx="3" fill="rgba(255, 255, 255, 0.90)" />
+<text x="546.3" y="100.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#1f2328">170.4M</text>
+<text x="546.3" y="231.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Thu</text>
+<text x="546.3" y="243.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#6e7781">12/31</text>
+<circle cx="639.4" cy="104.7" r="5.2" fill="#d97706" stroke="#ffffff" stroke-width="2"><title>2027-01-01: 224.9M tokens</title></circle>
+<rect x="616.8" y="85.2" width="45.2" height="13" rx="3" fill="rgba(255, 255, 255, 0.90)" />
+<text x="639.4" y="94.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#1f2328">224.9M</text>
 <text x="639.4" y="231.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#1f2328">TODAY</text>
-<text x="639.4" y="243.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#57606a">12/31</text>
+<text x="639.4" y="243.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#57606a">1/1</text>
 <rect x="34" y="252" width="9" height="9" rx="2" fill="#2da44e" fill-opacity="0.65" />
 <text x="47" y="260" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" fill="#6e7781">Daily commits</text>
 <line x1="126" y1="256.5" x2="140" y2="256.5" stroke="#d97706" stroke-width="2" />

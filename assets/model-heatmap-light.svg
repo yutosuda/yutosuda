@@ -5,18 +5,18 @@
   </clipPath>
 </defs>
 <text x="0.0" y="14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#6e7781">TOKENS</text>
-<text x="0.0" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">34.6B</text>
-<text x="0.0" y="61" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606a">150.6K turns</text>
+<text x="0.0" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">34.8B</text>
+<text x="0.0" y="61" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606a">152.0K turns</text>
 <text x="181.0" y="14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#6e7781">COST</text>
-<text x="181.0" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">$67,279</text>
+<text x="181.0" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">$67,535</text>
 <text x="181.0" y="61" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606a">Est. API value</text>
 <text x="362.0" y="14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#6e7781">MODELS</text>
-<text x="362.0" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">16</text>
+<text x="362.0" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">17</text>
 <circle cx="365.5" cy="57.5" r="3" fill="#ca8a04" />
-<text x="372.0" y="61" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606a">claude-opus-5-5 (84.7%)</text>
+<text x="372.0" y="61" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606a">claude-opus-5-5 (84.2%)</text>
 <text x="543.0" y="14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#6e7781">ACTIVE DAYS</text>
-<text x="543.0" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">99</text>
-<text x="543.0" y="61" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606a">Sep 1 – Dec 31</text>
+<text x="543.0" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">100</text>
+<text x="543.0" y="61" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606a">Sep 1 – Jan 1</text>
 <text x="0.5" y="91.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Jan</text>
 <text x="69.0" y="91.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Feb</text>
 <text x="123.8" y="91.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Mar</text>
@@ -29,6 +29,7 @@
 <text x="534.8" y="91.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Oct</text>
 <text x="603.3" y="91.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Nov</text>
 <text x="658.0" y="91.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Dec</text>
+<text x="712.9" y="91.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606a">Jan</text>
 <rect x="0.5" y="97.0" width="10.7" height="10.7" rx="2" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2025-12-28: No activity</title></rect>
 <rect x="0.5" y="110.7" width="10.7" height="10.7" rx="2" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2025-12-29: No activity</title></rect>
 <rect x="0.5" y="124.4" width="10.7" height="10.7" rx="2" fill="#ebedf0" stroke="#dce0e5" stroke-width="0.75"><title>2025-12-30: No activity</title></rect>
@@ -397,7 +398,8 @@
 <rect x="712.9" y="110.7" width="10.7" height="10.7" rx="2" fill="#5988f0"><title>2026-12-28: gemini-4-carbon (425.2M tokens, 2,083 turns)</title></rect>
 <rect x="712.9" y="124.4" width="10.7" height="10.7" rx="2" fill="#3fa2d4"><title>2026-12-29: gemini-4-neon (231.5M tokens, 1,407 turns)</title></rect>
 <rect x="712.9" y="138.1" width="10.7" height="10.7" rx="2" fill="#5988f0"><title>2026-12-30: gemini-4-carbon (123.3M tokens, 526 turns)</title></rect>
-<rect x="712.9" y="151.8" width="10.7" height="10.7" rx="2" fill="#5988f0"><title>2026-12-31: gemini-4-carbon (153.5M tokens, 652 turns)</title></rect>
+<rect x="712.9" y="151.8" width="10.7" height="10.7" rx="2" fill="#5988f0"><title>2026-12-31: gemini-4-carbon (170.4M tokens, 714 turns)</title></rect>
+<rect x="712.9" y="165.5" width="10.7" height="10.7" rx="2" fill="#5988f0"><title>2027-01-01: gemini-4-carbon (224.9M tokens, 1,309 turns)</title></rect>
 <text x="630.5" y="205.9" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" fill="#6e7781">Less</text>
 <rect x="634.5" y="197.9" width="9" height="9" rx="2" fill="#ebedf0" />
 <rect x="646.5" y="197.9" width="9" height="9" rx="2" fill="#cfd6df" />
@@ -407,27 +409,27 @@
 <text x="695.5" y="205.9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" fill="#6e7781">More</text>
 <rect x="0" y="219.89999999999998" width="724" height="6" rx="3" fill="#ebedf0" />
 <g clip-path="url(#share-bar-clip)">
-<rect x="0.00" y="219.89999999999998" width="610.08" height="6" fill="#ca8a04"><title>claude-opus-5-5: 29.3B (84.7%)</title></rect>
-<rect x="609.58" y="219.89999999999998" width="50.81" height="6" fill="#ea580c"><title>claude-opus-5-6: 2.42B (7.0%)</title></rect>
-<rect x="659.89" y="219.89999999999998" width="21.37" height="6" fill="#db2777"><title>claude-sonnet-5-5: 1.00B (2.9%)</title></rect>
-<rect x="680.76" y="219.89999999999998" width="13.52" height="6" fill="#2563eb"><title>gemini-4-carbon: 626.4M (1.8%)</title></rect>
-<rect x="693.79" y="219.89999999999998" width="12.21" height="6" fill="#7c3aed"><title>claude-fable-5-2: 563.4M (1.6%)</title></rect>
-<rect x="705.50" y="219.89999999999998" width="6.48" height="6" fill="#e11d48"><title>claude-opus-5: 287.6M (0.8%)</title></rect>
-<rect x="711.48" y="219.89999999999998" width="6.16" height="6" fill="#0284c7"><title>gemini-4-neon: 272.0M (0.8%)</title></rect>
-<rect x="717.13" y="219.89999999999998" width="3.48" height="6" fill="#4f46e5"><title>deepseek-v4.1-flash: 41.0M (0.1%)</title></rect>
-<rect x="720.12" y="219.89999999999998" width="3.48" height="6" fill="#9333ea"><title>claude-fable-5-1: 21.4M (&lt;0.1%)</title></rect>
-<rect x="723.10" y="219.89999999999998" width="0.82" height="6" fill="#0891b2"><title>claude-sonnet-5-6: 15.5M (&lt;0.1%)</title></rect>
-<rect x="723.42" y="219.89999999999998" width="0.80" height="6" fill="#1d4ed8"><title>gemini-4-carbon-ultra-a: 14.4M (&lt;0.1%)</title></rect>
-<rect x="723.72" y="219.89999999999998" width="0.78" height="6" fill="#64748b"><title>other (+5): 13.5M (&lt;0.1%)</title></rect>
+<rect x="0.00" y="219.89999999999998" width="603.82" height="6" fill="#ca8a04"><title>claude-opus-5-5: 29.3B (84.2%)</title></rect>
+<rect x="603.32" y="219.89999999999998" width="50.53" height="6" fill="#ea580c"><title>claude-opus-5-6: 2.43B (7.0%)</title></rect>
+<rect x="653.35" y="219.89999999999998" width="21.16" height="6" fill="#db2777"><title>claude-sonnet-5-5: 1.00B (2.9%)</title></rect>
+<rect x="674.01" y="219.89999999999998" width="17.54" height="6" fill="#2563eb"><title>gemini-4-carbon: 828.3M (2.4%)</title></rect>
+<rect x="691.05" y="219.89999999999998" width="12.10" height="6" fill="#7c3aed"><title>claude-fable-5-2: 563.8M (1.6%)</title></rect>
+<rect x="702.65" y="219.89999999999998" width="6.42" height="6" fill="#e11d48"><title>claude-opus-5: 287.6M (0.8%)</title></rect>
+<rect x="708.57" y="219.89999999999998" width="6.40" height="6" fill="#0284c7"><title>gemini-4-neon: 286.9M (0.8%)</title></rect>
+<rect x="714.47" y="219.89999999999998" width="3.47" height="6" fill="#4f46e5"><title>deepseek-v4.1-flash: 41.0M (0.1%)</title></rect>
+<rect x="717.44" y="219.89999999999998" width="3.47" height="6" fill="#9333ea"><title>claude-fable-5-1: 21.4M (&lt;0.1%)</title></rect>
+<rect x="720.41" y="219.89999999999998" width="0.82" height="6" fill="#0891b2"><title>claude-sonnet-5-6: 15.5M (&lt;0.1%)</title></rect>
+<rect x="720.73" y="219.89999999999998" width="0.80" height="6" fill="#1d4ed8"><title>gemini-4-carbon-ultra-a: 14.4M (&lt;0.1%)</title></rect>
+<rect x="721.03" y="219.89999999999998" width="3.47" height="6" fill="#64748b"><title>other (+6): 26.5M (&lt;0.1%)</title></rect>
 </g>
 <rect x="0.0" y="237.9" width="9" height="9" rx="2.5" fill="#ca8a04" />
 <text x="15.0" y="245.9" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#1f2328">claude-opus-5-5</text>
 <text x="260.0" y="245.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">29.3B</text>
-<text x="314.0" y="245.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">84.7%</text>
+<text x="314.0" y="245.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">84.2%</text>
 <text x="348.0" y="245.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">71d</text>
 <rect x="376.0" y="237.9" width="9" height="9" rx="2.5" fill="#ea580c" />
 <text x="391.0" y="245.9" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#1f2328">claude-opus-5-6</text>
-<text x="636.0" y="245.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">2.42B</text>
+<text x="636.0" y="245.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">2.43B</text>
 <text x="690.0" y="245.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">7.0%</text>
 <text x="724.0" y="245.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">3d</text>
 <rect x="0.0" y="259.9" width="9" height="9" rx="2.5" fill="#db2777" />
@@ -437,12 +439,12 @@
 <text x="348.0" y="267.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">1d</text>
 <rect x="376.0" y="259.9" width="9" height="9" rx="2.5" fill="#2563eb" />
 <text x="391.0" y="267.9" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#1f2328">gemini-4-carbon</text>
-<text x="636.0" y="267.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">626.4M</text>
-<text x="690.0" y="267.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">1.8%</text>
-<text x="724.0" y="267.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">3d</text>
+<text x="636.0" y="267.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">828.3M</text>
+<text x="690.0" y="267.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">2.4%</text>
+<text x="724.0" y="267.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">4d</text>
 <rect x="0.0" y="281.9" width="9" height="9" rx="2.5" fill="#7c3aed" />
 <text x="15.0" y="289.9" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#1f2328">claude-fable-5-2</text>
-<text x="260.0" y="289.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">563.4M</text>
+<text x="260.0" y="289.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">563.8M</text>
 <text x="314.0" y="289.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">1.6%</text>
 <text x="348.0" y="289.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">8d</text>
 <rect x="376.0" y="281.9" width="9" height="9" rx="2.5" fill="#e11d48" />
@@ -452,7 +454,7 @@
 <text x="724.0" y="289.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">10d</text>
 <rect x="0.0" y="303.9" width="9" height="9" rx="2.5" fill="#0284c7" />
 <text x="15.0" y="311.9" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#1f2328">gemini-4-neon</text>
-<text x="260.0" y="311.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">272.0M</text>
+<text x="260.0" y="311.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">286.9M</text>
 <text x="314.0" y="311.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">0.8%</text>
 <text x="348.0" y="311.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">3d</text>
 <rect x="376.0" y="303.9" width="9" height="9" rx="2.5" fill="#4f46e5" />
@@ -476,8 +478,8 @@
 <text x="314.0" y="355.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">&lt;0.1%</text>
 <text x="348.0" y="355.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">—</text>
 <rect x="376.0" y="347.9" width="9" height="9" rx="2.5" fill="#64748b" />
-<text x="391.0" y="355.9" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#1f2328">other (+5)</text>
-<text x="636.0" y="355.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">13.5M</text>
+<text x="391.0" y="355.9" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#1f2328">other (+6)</text>
+<text x="636.0" y="355.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#57606a">26.5M</text>
 <text x="690.0" y="355.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">&lt;0.1%</text>
 <text x="724.0" y="355.9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#6e7781">—</text>
 </svg>
